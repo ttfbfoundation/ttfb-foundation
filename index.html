@@ -122,7 +122,8 @@ header{transition:box-shadow .3s}header.raised{box-shadow:0 5px 25px #42241112}
 summary{cursor:pointer;color:var(--red);padding:12px 0}details{border-top:1px solid #ded0bd}.reports>div{width:100%}.reports details{padding:6px 0}
 @media(max-width:760px){.timeline,.films{grid-template-columns:1fr;gap:12px}.bar{grid-template-columns:9.2em 1fr 2.6em;font-size:13px;gap:6px}.stats,.gallery{grid-template-columns:1fr 1fr}.stats button:nth-child(n){border:0}.stats button:nth-child(even){border-left:1px solid #dacdb8}.filters button,#expand,#replay{font-size:13px;padding:6px 11px}#expand{margin:0}.lead .eyebrow{letter-spacing:.07em;font-size:9px}.lead br:not(h1 br){display:none}.timeline{padding:6%}#fact{min-height:0}#impact .row{gap:6px;flex-wrap:wrap}#impact h2{font-size:26px}.films h3{font-size:18px;margin:8px 0}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-[hidden]{display:none!important}#screen{min-width:0}.films aside{min-width:0}@media(max-width:1170px){nav{gap:15px;font-size:14px}}</style></head>
+[hidden]{display:none!important}#screen{min-width:0}.films aside{min-width:0}@media(max-width:1170px){nav{gap:15px;font-size:14px}}#autoplay{font:16px Arial;flex-shrink:0}.controls>div{flex-shrink:0}.visual .outgoing{position:absolute;left:0;top:0;pointer-events:none;animation:fadePhoto .75s ease both}@keyframes fadePhoto{to{opacity:0}}@media(max-width:490px){.controls div{gap:5px}.controls{font-size:12px;min-height:44px;line-height:1.5}#caption{letter-spacing:0;text-wrap:balance}}
+</style></head>
 <body id="top"><header><div class="wrap row"><a class="brand" href="#top"><svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="瓦城基金會 Logo">
                             <path d="M50 10 L14 42 C11 45 13 49 17 49 L23 49 L23 82 C23 86 26 89 30 89 L70 89 C74 89 77 86 77 82 L77 49 L83 49 C87 49 89 45 86 42 Z" fill="#FAF7F2"></path>
                             <path d="M50 76 C50 76 31 62 31 48.5 C31 42 36 37.5 41.5 37.5 C45.2 37.5 48.3 39.6 50 42.5 C51.7 39.6 54.8 37.5 58.5 37.5 C64 37.5 69 42 69 48.5 C69 62 50 76 50 76 Z" fill="#C8161D"></path>
@@ -130,7 +131,7 @@ summary{cursor:pointer;color:var(--red);padding:12px 0}details{border-top:1px so
                             <path d="M92 71 C92 71 88 68 88 65.2 C88 63.7 89.2 62.6 90.4 62.6 C91.2 62.6 91.8 63.1 92 63.7 C92.2 63.1 92.8 62.6 93.6 62.6 C94.8 62.6 96 63.7 96 65.2 C96 68 92 71 92 71 Z" fill="#FAF7F2"></path>
                         </svg><div>瓦城泰統慈善基金會<small>TTFB CHARITY FOUNDATION</small></div></a><button id="menu" aria-label="導覽選單" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav"><a href="#about">關於我們</a><a href="#impact">十年成果</a><a href="#projects">公益行動</a><a href="#films">紀實影音</a><a href="#moments">活動相簿</a><a href="#reports">年度報告</a><a class="pill" href="#contact">聯絡我們 <span>↗</span></a></nav></div></header>
 <main><section class="wrap hero"><div class="lead"><div class="eyebrow">TTFB CHARITY FOUNDATION　·　2016 — 2026</div><h1>守護家庭<br><span>連結世代</span></h1><p>陪孩子在病房裡笑一場，陪阿公練一支舞。<br>十年來，我們和許多家庭一起，把陪伴變成日常。</p><div class="actions"><a class="pill" href="#projects">探索公益行動 <span>↓</span></a><a class="watch" href="#films">▷　觀看紀實影片</a></div></div>
-<div class="visual"><img id="cover" fetchpriority="high" src="https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg" alt="紅鼻子醫生與臺北榮總醫護團隊"><svg class="heart" viewBox="0 0 116 108" aria-hidden="true"><path d="M56 95C33 75 1 40 16 25Q33 9 52 47C70 -9 115 10 94 49Q84 68 49 91" fill="none" stroke="#c03b2f" stroke-width="5" stroke-linecap="round"/><path d="M8 7l10 7M36 3l2 9M2 53l8 2" stroke="#da932e" stroke-width="4" stroke-linecap="round"/></svg><div class="controls"><span id="caption" aria-live="polite">01　／　紅鼻子醫生・臺北榮總</span><div><button class="circle" id="prev" aria-label="上一張">←</button><button class="circle" id="next" aria-label="下一張">→</button></div></div></div></section>
+<div class="visual"><img id="cover" fetchpriority="high" src="https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg" alt="紅鼻子醫生與臺北榮總醫護團隊"><svg class="heart" viewBox="0 0 116 108" aria-hidden="true"><path d="M56 95C33 75 1 40 16 25Q33 9 52 47C70 -9 115 10 94 49Q84 68 49 91" fill="none" stroke="#c03b2f" stroke-width="5" stroke-linecap="round"/><path d="M8 7l10 7M36 3l2 9M2 53l8 2" stroke="#da932e" stroke-width="4" stroke-linecap="round"/></svg><div class="controls"><span id="caption" aria-live="off">01　／　紅鼻子醫生・臺北榮總</span><div><button class="circle" id="prev" aria-label="上一張">←</button><button class="circle" id="autoplay" aria-label="暫停自動輪播">Ⅱ</button><button class="circle" id="next" aria-label="下一張">→</button></div></div></div></section>
 <section class="band" id="impact"><div class="wrap"><div class="eyebrow">OUR IMPACT</div><div class="row"><h2>十年公益成果</h2><button id="replay">↻　重播數據</button></div><div class="stats" id="stats"></div><div class="timeline"><div><div class="eyebrow">2016 — 2025</div><h3>專案推動年數</h3><p id="fact" aria-live="polite"></p></div><div id="bars"></div></div></div></section>
 <section class="wrap section" id="projects"><div class="eyebrow">OUR WORK</div><h2>六大公益行動</h2><div class="filters" id="groups"><button id="expand">全部展開 ＋</button></div><div class="grid" id="stories"></div></section>
 <section class="band" id="about"><div class="wrap section about"><img loading="lazy" src="https://cdn.phototourl.com/anon/2026-12-15-729a0ba6-1097-48ce-8df5-041191d7f03a.jpg" alt="執行長吳丹鳳"><div><div class="eyebrow">OUR STORY　／　關於基金會</div><h2>從一張餐桌開始</h2><p>在瓦城，一家人圍著餐桌吃飯，是我們最熟悉的風景。2016 年，瓦城泰統慈善基金會成立。我們想把餐桌旁的那份關心，帶到病房、社區和部落。</p><p>我們與弘道老人福利基金會、紅鼻子關懷小丑協會、臺北榮民總醫院、基督教救助協會和台灣世界展望會一起，陪伴不同年齡的家人，也照顧那些總在照顧別人的人。</p><blockquote>「公益不是遠距離的捐助，而是彎下腰、走進現場的真實陪伴。」</blockquote>執行長　吳丹鳳　<i>Kelly Woo</i></div></div></section>
@@ -158,8 +159,42 @@ summary{cursor:pointer;color:var(--red);padding:12px 0}details{border-top:1px so
 const $=s=>document.querySelector(s), photos=["https://instasize.com/api/image/44025cef57cb68b2019c89ebbafaa5ee0fb086aaa73256ae1187cc8783396608.webp","https://cdn.phototourl.com/anon/2026-12-15-729a0ba6-1097-48ce-8df5-041191d7f03a.jpg","https://img.youtube.com/vi/PHvpI5Bpka0/maxresdefault.jpg","https://img.youtube.com/vi/PHvpI5Bpka0/maxresdefault.jpg","https://img.youtube.com/vi/vTcrw1-yWxg/maxresdefault.jpg","https://img.youtube.com/vi/KA_RJ7Gybbw/maxresdefault.jpg","https://img.youtube.com/vi/4vvi2QwUZp8/maxresdefault.jpg","https://cdn.phototourl.com/anon/2026-12-15-233fa561-8822-4d6b-b7cb-b4464164eeb8.jpg","https://cdn.phototourl.com/anon/2026-12-11-275532a2-42fa-4627-ae90-72b4a6eeb6e2.webp","https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg","https://cdn.phototourl.com/anon/2026-12-11-892fc967-a38a-4bf0-b0d6-0bffaf83237c.jpg","https://cdn.phototourl.com/anon/2026-12-11-4acf4bd8-6c55-4957-a4dc-f344d402842b.jpg","https://instasize.com/api/image/e4a674c1164f43165d88b3e6735e8b49d44e1c6b213d03b70108212f1ddacea3.jpeg","https://instasize.com/api/image/5c407e90659b4245ccb626b2b429bb26eae47c08cbbcd0920b13647f1dc46d74.png","https://instasize.com/api/image/6455c3e9179826c0d5491c6806b91e02d2215d3d76b25734abe7c58852421000.png"];
 const slides=[[9,'紅鼻子醫生・臺北榮總'],[8,'舞動一家人・跨世代共舞'],[13,'蔬菜箱・南投部落'],[14,'1919 愛走動・單車環台']];
 let current=0;
-function move(n){current=(current+n+slides.length)%slides.length;const [i,label]=slides[current];$('#cover').src=photos[i];$('#cover').alt=label;$('#caption').textContent='0'+(current+1)+'　／　'+label}
+const cover=$('#cover'),play=$('#autoplay'),motion=matchMedia('(prefers-reduced-motion: reduce)');
+let paused=motion.matches,timer,revision=0;
+function schedule(){
+ clearTimeout(timer);
+ const label=paused?'開始自動輪播':'暫停自動輪播';
+ play.textContent=paused?'▶':'Ⅱ';play.title=label;play.setAttribute('aria-label',label);
+ $('#caption').setAttribute('aria-live',paused?'polite':'off');
+ if(!paused&&!document.hidden)timer=setTimeout(()=>move(1,true),5000);
+}
+function move(n,automatic=false){
+ clearTimeout(timer);
+ const token=++revision;
+ function tryPhoto(step){
+  if(step>=slides.length){schedule();return}
+  const index=(current+n*step+slides.length)%slides.length;
+  const [i,label]=slides[index],img=new Image();
+  img.onerror=()=>{if(token===revision)tryPhoto(step+1)};
+  img.onload=()=>{
+   if(token!==revision)return;
+   if(automatic&&(paused||document.hidden)){schedule();return}
+   document.querySelector('.outgoing')?.remove();
+   if(!motion.matches&&cover.naturalWidth){
+    const last=cover.cloneNode(false);last.removeAttribute('id');last.className='outgoing';last.alt='';last.setAttribute('aria-hidden','true');cover.after(last);setTimeout(()=>last.remove(),800);
+   }
+   current=index;cover.src=img.src;cover.alt=label;
+   $('#caption').textContent='0'+(current+1)+'　／　'+label;schedule();
+  };
+  img.src=photos[i];
+ }
+ tryPhoto(1);
+}
+play.onclick=()=>{paused=!paused;revision++;schedule()};
 $('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
+document.addEventListener('visibilitychange',schedule);
+motion.addEventListener('change',()=>{if(motion.matches){paused=true;schedule()}});
+schedule();
 function menu(open){$('#nav').classList.toggle('open',open);$('#menu').setAttribute('aria-expanded',String(open));$('#menu').textContent=open?'×':'☰'}
 $('#menu').onclick=()=>menu(!$('#nav').classList.contains('open'));$('#nav').onclick=()=>menu(false);document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 const dialog=$('dialog');$('dialog button').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
