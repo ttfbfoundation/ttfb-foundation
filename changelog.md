@@ -10,6 +10,14 @@
 
 目前沒有待發布的變更。下次改版時在此記錄變更內容、影響範圍、資料庫異動與測試結果。正式站驗證通過後，移至下方並補上版本、日期和提交連結。
 
+## 1.2.0 ｜ 2026-12-15 ｜ 首頁照片自動輪播
+
+**已上線** · [網站程式 a802806](https://github.com/ttfbfoundation/ttfb-foundation/commit/a80280640bec73e30d643e09938ac79e1051cbee) · [與前版比較](https://github.com/ttfbfoundation/ttfb-foundation/compare/33ae870d4eb98c5af11a58c329ade1726ebc090f...a80280640bec73e30d643e09938ac79e1051cbee)
+
+- 首頁四張照片每 5 秒依序淡入切換，同步更新編號及活動名稱。保留上一張、下一張，新增暫停與繼續功能。
+- 分頁隱藏時停止計時，回到頁面後依原先設定繼續。裝置開啟「減少動態效果」時預設暫停。
+- 正式站確認四張照片依序顯示，測試暫停、手動從第四張切回第一張、續播，並檢查手機版面。未變更 Supabase 資料庫。
+
 ## 1.1.0 ｜ 2026-12-15 ｜ 影片頁內播放與互動效果
 
 **已上線** · [網站程式 33ae870](https://github.com/ttfbfoundation/ttfb-foundation/commit/33ae870d4eb98c5af11a58c329ade1726ebc090f) · [與前版比較](https://github.com/ttfbfoundation/ttfb-foundation/compare/7aee021454ae30d68b3cc7e22aa684f3e02d49c6...33ae870d4eb98c5af11a58c329ade1726ebc090f)
