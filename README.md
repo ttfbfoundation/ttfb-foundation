@@ -4,12 +4,13 @@
 
 [瀏覽官網](https://ttfb-foundation.vercel.app/) · [查看改版紀錄](./changelog.md) · [Vercel 部署管理](https://vercel.com/ttfbfoundation-1790/ttfb-foundation) · [Supabase 資料管理](https://supabase.com/dashboard/project/wuopqfyyqvevpztlkskf)
 
-目前正式版 **1.1.0** ｜ 2026-12-15 ｜ [網站程式 33ae870](https://github.com/ttfbfoundation/ttfb-foundation/commit/33ae870d4eb98c5af11a58c329ade1726ebc090f)
+目前正式版 **1.2.0** ｜ 2026-12-15 ｜ [網站程式 a802806](https://github.com/ttfbfoundation/ttfb-foundation/commit/a80280640bec73e30d643e09938ac79e1051cbee)
 
 ## 網站導覽
 
 | 區域 | 訪客可以做什麼 |
 | --- | --- |
+| [首頁](https://ttfb-foundation.vercel.app/) | 四張活動照片每 5 秒自動淡入切換，可暫停、續播或手動切換。分頁隱藏時暫停，開啟「減少動態效果」時預設不自動播放。 |
 | [十年成果](https://ttfb-foundation.vercel.app/#impact) | 重播六項成果數字，點選七項專案長條查看各自的推動年數與說明。 |
 | [公益行動](https://ttfb-foundation.vercel.app/#projects) | 依服務對象篩選六個專案，逐項或一次展開故事。 |
 | [關於我們](https://ttfb-foundation.vercel.app/#about) | 閱讀成立緣起、合作夥伴介紹與執行長寄語。 |
@@ -33,7 +34,7 @@
 ## 每次改版的發布清單
 
 1. 核對 GitHub 的 main 分支、正式站與最新改版紀錄。確認本次修改範圍與版本號。
-2. 更新網站或資料庫，在桌機和手機檢查導覽、數字重播、篩選、故事展開、影片頁內播放、相簿及報告連結。確認六個專案正常讀取，並核對資料是否來自 Supabase。
+2. 更新網站或資料庫，在桌機和手機檢查導覽、首頁自動輪播與暫停、數字重播、篩選、故事展開、影片頁內播放、相簿及報告連結。確認六個專案正常讀取，並核對資料是否來自 Supabase。
 3. **每次改版都同步更新 README.md 和 changelog.md**。前者維護目前版本、日期與操作方式，後者按時間倒序記錄變更、測試及部署結果。只改資料庫內容也要記錄。
 4. 將變更提交到 GitHub。現行 Vercel 採手動部署，請將對應版本的 index.html 部署到既有專案 ttfb-foundation。僅修改文件時不需重新部署網站。
 5. 待 Vercel 顯示 Ready，開啟正式網址複查。本次驗證通過後才標為已上線，並補上對應的網站程式提交連結。未完成的項目留在「尚未發布」。
