@@ -1,297 +1,1866 @@
-<!doctype html>
-<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>瓦城泰統慈善基金會｜守護家庭，連結世代</title><meta name="description" content="從臺北榮總的兒童病房，到南投部落的菜園，認識瓦城泰統慈善基金會自 2016 年以來的六大公益行動。"><meta property="og:image" content="https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600&display=swap"><style>*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:86px}
-body{margin:0;background:#fffcf6;color:#372621;font:16px/1.8 'PingFang TC','Microsoft JhengHei',sans-serif;--red:#a52d26;--light:#f6efdf}
-a,button{color:inherit;text-decoration:none;cursor:pointer}
-button{font:inherit;background:none;border:0;padding:0}
-img{width:100%;display:block;object-fit:cover}
-header{position:sticky;top:0;background:#fffcf6fa;z-index:3;border-bottom:1px solid #e8dece}
-.wrap{width:min(88%,1210px);margin:auto}
-.row,nav,.brand,.controls{display:flex;align-items:center;justify-content:space-between;gap:22px}
-header .row{height:82px}
-.brand{gap:12px;font-size:20px;letter-spacing:.06em;line-height:1.4;font-weight:650}
-.brand svg{background:#c8161d;width:46px;border-radius:14px}
-.brand small{display:block;font:10px/1.6 Arial;letter-spacing:.18em}
-nav{gap:clamp(15px,2.4vw,44px);font-size:15px}
-nav a:hover,footer a:hover{color:#da7653}
-.pill{display:inline-flex;align-items:center;gap:25px;background:var(--red);color:#fff;padding:12px 26px;border-radius:40px;letter-spacing:.07em}
-.pill:hover{background:#79251e;color:white}
-nav .pill{padding:8px 20px;gap:12px}
-#menu{display:none}
-.hero{display:grid;grid-template-columns:44% 53%;justify-content:space-between;align-items:center;padding:4.5vw 0 4vw}
-.eyebrow{display:flex;align-items:center;gap:13px;color:var(--red);font:600 12px/1.6 Georgia,serif;letter-spacing:.16em}
-.eyebrow:before{content:'';width:38px;height:1px;background:currentColor}
-h1,h2,h3,blockquote{font-family:'Noto Serif TC','Songti TC','PMingLiU',serif;font-weight:600;letter-spacing:.07em;line-height:1.35;margin:18px 0}
-h1{font-size:clamp(54px,6vw,88px);line-height:1.24}
-h1 span{color:var(--red)}
-h2{font-size:clamp(32px,3.3vw,52px)}
-h3{font-size:25px}
-p{color:#69574e;line-height:2;letter-spacing:.04em}
-.lead p{max-width:24em;margin:22px 0 32px;font-size:17px}
-.actions{display:flex;gap:28px;align-items:center}
-.watch{border-bottom:1px solid;padding:6px 0}
-.visual{position:relative}
-.visual img{height:clamp(410px,37vw,545px);border-radius:48% 48% 8px 8px / 52% 52% 8px 8px;object-position:50% 40%;background:var(--light)}
-.heart{position:absolute;top:6%;left:2%;width:19%;transform:rotate(-14deg)}
-.controls{margin-top:15px;font-size:14px;letter-spacing:.05em}
-.controls div{display:flex;gap:9px}
-.circle{display:grid;place-items:center;width:42px;height:42px;border:1px solid #b7a493;border-radius:50%;font:22px Georgia}
-.circle:hover{background:var(--red);color:white}
-.band{background:var(--light)}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);padding:38px 0;text-align:center}
-.stats div+div{border-left:1px solid #dacdb8}
-.stats strong{display:block;font:normal clamp(35px,4vw,60px)/1.3 Georgia;color:var(--red)}
-.stats small{font-size:15px}
-.section{padding:90px 0}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:42px 28px;margin-top:36px}
-.card{text-align:left}
-.card img{aspect-ratio:1.48;border-radius:5px;transition:.3s}
-.card:hover img{transform:translateY(-5px)}
-.card small{display:block;color:var(--red);margin-top:16px;letter-spacing:.13em}
-.card h3{margin:5px 0}
-.card h3:after{content:'↗';float:right;font:21px Arial;color:var(--red)}
-.card p{margin:8px 0;font-size:15px}
-.about{display:grid;grid-template-columns:36% 55%;align-items:center;justify-content:space-between}
-.about img{border-radius:50% 50% 4px 4px;aspect-ratio:4/5;object-position:top}
-.films{grid-template-columns:repeat(2,1fr)}
-.films iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:6px;background:#241916}
-.films article{font-size:19px;min-width:0}
-.films span{display:block;margin-top:12px}
-.films span:first-letter{color:var(--red)}
-.gallery{display:flex;gap:12px;overflow:auto;padding-bottom:16px}
-.gallery button{flex:0 0 28%}
-.gallery img{aspect-ratio:1.25}
-.reports{border-top:1px solid #d9cbb8;padding:40px 0 70px}
-footer{background:#43251f;color:white;padding:55px 0}
-footer a{display:inline-block;margin:8px 18px 0 0}
-footer small{color:#efcebf}
-dialog{border:0;width:min(92%,720px);max-height:88dvh;padding:0;background:#fffcf6;color:inherit;border-radius:12px}
-dialog::backdrop{background:#281711b8}
-dialog img{max-height:54vh;object-fit:contain;background:#241916}
-dialog article{padding:24px 7%}
-dialog .circle{position:sticky;top:10px;float:right;margin:10px 10px -52px 0;background:white;color:#372621}
-#menu{font-size:24px}
-@media(max-width:1020px){#menu{display:block}
-nav{display:none}
-nav.open{display:flex;position:absolute;top:100%;left:0;right:0;background:#fffcf6;padding:26px;flex-direction:column;box-shadow:0 16px 20px #44221115}
-.actions{gap:14px}
-.pill{padding:10px 16px;gap:10px}
-.grid{grid-template-columns:1fr 1fr}
-.hero{grid-template-columns:46% 50%}
-.lead p{font-size:16px}
-}
-@media(max-width:760px){header .row{height:68px}
-.brand{font-size:16px;gap:8px}
-.brand svg{width:38px}
-.brand small{font-size:8px}
-.hero,.about,.grid{grid-template-columns:1fr}
-.hero{padding:38px 0 28px;gap:32px}
-h1{font-size:clamp(48px,13vw,66px);margin:14px 0}
-.lead p{margin:16px 0 22px}
-.visual img{height:83vw}
-.stats{grid-template-columns:1fr 1fr;row-gap:24px}
-.stats div:nth-child(3){border:0}
-.stats small{font-size:13px}
-.section{padding:55px 0}
-.about img{width:75%;margin:0 auto 36px}
-.gallery button{flex-basis:78%}
-.reports,footer .row{align-items:start;flex-direction:column}
-.eyebrow{font-size:10px}
-.controls{gap:6px;font-size:13px}
-.grid{gap:28px}
-.actions{font-size:15px}
-.circle{width:38px;height:38px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-*{transition:none!important}
-}
+<!DOCTYPE html>
+<html lang="zh-Hant" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>瓦城泰統慈善基金會 | 守護家庭、連結世代 — 讓愛成為日常行動</title>
+    
+    <!-- Google Fonts: Noto Sans TC & Noto Serif TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Chart.js for Real Project Duration & Depth Visualization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
 
-header{transition:box-shadow .3s}header.raised{box-shadow:0 5px 25px #42241112}
-@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
-@keyframes drift{50%{transform:translateY(-7px)}}@keyframes pulse{50%{transform:scale(1.08);opacity:.8}}
-@keyframes grow{from{transform:scaleX(0)}}
-.enter,.lead,.visual,dialog[open],details[open]>div,.gallery button:not([hidden]),.card.enter:not([hidden]){animation:rise .65s ease both}
-.visual img{animation:drift 7s ease-in-out infinite}.heart{animation:pulse 4s ease-in-out infinite;rotate:-14deg;transform:none}
-.pill,.circle,.filters button,.gallery img,.filmPick,.stats button{transition:all .25s}.pill:hover,.stats button:hover{transform:translateY(-3px)}
-#impact{padding:52px 0}.stats{grid-template-columns:repeat(3,1fr);row-gap:28px}.stats button:not(:nth-child(3n+1)){border-left:1px solid #dacdb8}.stats small{display:block}.stats strong{font-variant-numeric:tabular-nums}.stats button:hover strong{color:#c64630}
-.filters{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.filters button,#replay,#expand{padding:7px 17px;border:1px solid #d2bfae;border-radius:30px;font-size:14px}.filters button[aria-pressed=true],.filters button:hover,#replay:hover,#expand:hover{background:var(--red);color:white;border-color:var(--red)}
-#expand{margin-left:auto}.timeline{display:grid;grid-template-columns:34% 1fr;gap:6%;background:#fffcf6;padding:4%;align-items:center;border-radius:10px}.bar{display:grid;grid-template-columns:10em 1fr 3em;gap:10px;align-items:center;width:100%;text-align:left;font-size:14px;padding:6px 0}.bar i{height:16px;background:var(--red);border-radius:0 20px 20px 0;transform-origin:left}.enter .bar i{animation:grow 1.1s ease both}.bar:hover,.bar:focus,.bar[aria-pressed=true]{color:var(--red);font-weight:bold}.bar[aria-pressed=true] i{box-shadow:0 0 0 3px #dbaf8140}#fact{min-height:4em;color:var(--red)}
-#stories{align-items:start}.card>button{width:100%;text-align:left}.card h3:after{content:'＋'}.card:has([aria-expanded=true]) h3:after{content:'－'}.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .42s}.more>div{overflow:hidden}.card:has([aria-expanded=true]) .more{grid-template-rows:1fr}.more strong{color:var(--red)}
-.gallery{display:grid;grid-template-columns:repeat(4,1fr)}.gallery button{overflow:hidden;border-radius:5px}.gallery button:hover img{transform:scale(1.06)}dialog .row{margin-top:16px}
-.films{grid-template-columns:1.9fr 1fr;align-items:start}.films iframe{width:100%;display:block;aspect-ratio:16/9;border:none;border-radius:8px;background:#211916}.filmPick{display:flex;width:100%;align-items:center;text-align:left;gap:12px;padding:10px;border-radius:6px;font-size:15px}.filmPick img{width:35%;aspect-ratio:16/9;border-radius:4px}.filmPick[aria-pressed=true],.filmPick:hover{background:var(--light);color:var(--red)}.filmPick:hover{transform:translateX(3px)}.films h3{font-size:21px}.films aside{display:grid;gap:6px}.films b{color:var(--red);font-size:14px}
-summary{cursor:pointer;color:var(--red);padding:12px 0}details{border-top:1px solid #ded0bd}.reports>div{width:100%}.reports details{padding:6px 0}
-@media(max-width:760px){.timeline,.films{grid-template-columns:1fr;gap:12px}.bar{grid-template-columns:9.2em 1fr 2.6em;font-size:13px;gap:6px}.stats,.gallery{grid-template-columns:1fr 1fr}.stats button:nth-child(n){border:0}.stats button:nth-child(even){border-left:1px solid #dacdb8}.filters button,#expand,#replay{font-size:13px;padding:6px 11px}#expand{margin:0}.lead .eyebrow{letter-spacing:.07em;font-size:9px}.lead br:not(h1 br){display:none}.timeline{padding:6%}#fact{min-height:0}#impact .row{gap:6px;flex-wrap:wrap}#impact h2{font-size:26px}.films h3{font-size:18px;margin:8px 0}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-[hidden]{display:none!important}#screen{min-width:0}.films aside{min-width:0}@media(max-width:1170px){nav{gap:15px;font-size:14px}}#autoplay{font:16px Arial;flex-shrink:0}.controls>div{flex-shrink:0}.visual .outgoing{position:absolute;left:0;top:0;pointer-events:none;animation:fadePhoto .75s ease both}@keyframes fadePhoto{to{opacity:0}}@media(max-width:490px){.controls div{gap:5px}.controls{font-size:12px;min-height:44px;line-height:1.5}#caption{letter-spacing:0;text-wrap:balance}}
-#about{border-bottom:1px solid #dfd2bf}#about .eyebrow{flex-wrap:wrap;letter-spacing:.1em}@media(max-width:480px){#about .eyebrow:before{width:20px}}
-</style></head>
-<body id="top"><header><div class="wrap row"><a class="brand" href="#top"><svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="瓦城基金會 Logo">
-                            <path d="M50 10 L14 42 C11 45 13 49 17 49 L23 49 L23 82 C23 86 26 89 30 89 L70 89 C74 89 77 86 77 82 L77 49 L83 49 C87 49 89 45 86 42 Z" fill="#FAF7F2"></path>
-                            <path d="M50 76 C50 76 31 62 31 48.5 C31 42 36 37.5 41.5 37.5 C45.2 37.5 48.3 39.6 50 42.5 C51.7 39.6 54.8 37.5 58.5 37.5 C64 37.5 69 42 69 48.5 C69 62 50 76 50 76 Z" fill="#C8161D"></path>
-                            <path d="M84 85 C84 85 78 80.5 78 76.5 C78 74.3 79.7 72.8 81.5 72.8 C82.7 72.8 83.6 73.5 84 74.4 C84.4 73.5 85.3 72.8 86.5 72.8 C88.3 72.8 90 74.3 90 76.5 C90 80.5 84 85 84 85 Z" fill="#FAF7F2"></path>
-                            <path d="M92 71 C92 71 88 68 88 65.2 C88 63.7 89.2 62.6 90.4 62.6 C91.2 62.6 91.8 63.1 92 63.7 C92.2 63.1 92.8 62.6 93.6 62.6 C94.8 62.6 96 63.7 96 65.2 C96 68 92 71 92 71 Z" fill="#FAF7F2"></path>
-                        </svg><div>瓦城泰統慈善基金會<small>TTFB CHARITY FOUNDATION</small></div></a><button id="menu" aria-label="導覽選單" aria-expanded="false" aria-controls="nav">☰</button><nav id="nav"><a href="#about">關於我們</a><a href="#impact">十年成果</a><a href="#projects">公益行動</a><a href="#films">紀實影音</a><a href="#moments">活動相簿</a><a href="#reports">年度報告</a><a class="pill" href="#contact">聯絡我們 <span>↗</span></a></nav></div></header>
-<main><section class="wrap hero"><div class="lead"><div class="eyebrow">TTFB CHARITY FOUNDATION　·　2016 — 2026</div><h1>守護家庭<br><span>連結世代</span></h1><p>陪孩子在病房裡笑一場，陪阿公練一支舞。<br>十年來，我們和許多家庭一起，把陪伴變成日常。</p><div class="actions"><a class="pill" href="#projects">探索公益行動 <span>↓</span></a><a class="watch" href="#films">▷　觀看紀實影片</a></div></div>
-<div class="visual"><img id="cover" fetchpriority="high" src="https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg" alt="紅鼻子醫生與臺北榮總醫護團隊"><svg class="heart" viewBox="0 0 116 108" aria-hidden="true"><path d="M56 95C33 75 1 40 16 25Q33 9 52 47C70 -9 115 10 94 49Q84 68 49 91" fill="none" stroke="#c03b2f" stroke-width="5" stroke-linecap="round"/><path d="M8 7l10 7M36 3l2 9M2 53l8 2" stroke="#da932e" stroke-width="4" stroke-linecap="round"/></svg><div class="controls"><span id="caption" aria-live="off">01　／　紅鼻子醫生・臺北榮總</span><div><button class="circle" id="prev" aria-label="上一張">←</button><button class="circle" id="autoplay" aria-label="暫停自動輪播">Ⅱ</button><button class="circle" id="next" aria-label="下一張">→</button></div></div></div></section>
-<section class="band" id="about"><div class="wrap section about"><img loading="lazy" src="https://cdn.phototourl.com/anon/2026-12-15-729a0ba6-1097-48ce-8df5-041191d7f03a.jpg" alt="執行長吳丹鳳"><div><div class="eyebrow">MESSAGE FROM THE CEO　／　執行長的話</div><h2>從一張餐桌開始</h2><p>在瓦城，一家人圍著餐桌吃飯，是我們最熟悉的風景。2016 年，瓦城泰統慈善基金會成立。我們想把餐桌旁的那份關心，帶到病房、社區和部落。</p><p>我們與弘道老人福利基金會、紅鼻子關懷小丑協會、臺北榮民總醫院、基督教救助協會和台灣世界展望會一起，陪伴不同年齡的家人，也照顧那些總在照顧別人的人。</p><blockquote>「公益不是遠距離的捐助，而是彎下腰、走進現場的真實陪伴。」</blockquote>執行長　吳丹鳳　<i>Kelly Woo</i></div></div></section>
-<section class="band" id="impact"><div class="wrap"><div class="eyebrow">OUR IMPACT</div><div class="row"><h2>十年公益成果</h2><button id="replay">↻　重播數據</button></div><div class="stats" id="stats"></div><div class="timeline"><div><div class="eyebrow">2016 — 2025</div><h3>專案推動年數</h3><p id="fact" aria-live="polite"></p></div><div id="bars"></div></div></div></section>
-<section class="wrap section" id="projects"><div class="eyebrow">OUR WORK</div><h2>六大公益行動</h2><div class="filters" id="groups"><button id="expand">全部展開 ＋</button></div><div class="grid" id="stories"></div></section>
+    <!-- Tailwind Config for Brand Palette & Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            red: '#C83E3B',      // 瓦城品牌溫暖朱紅
+                            coral: '#DF5D5A',    // 柔和暖珊瑚紅
+                            light: '#FDF3F2',    // 淺暖粉底
+                            cream: '#FAF7F2',    // 米白紙張質感背景
+                            sand: '#F1EBE1',     // 暖沙色區塊
+                            charcoal: '#2B2623', // 深炭灰主文字
+                            muted: '#6A615B',    // 暖灰次要文字
+                            gold: '#D98A3C'      // 暖金點綴
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans TC"', 'sans-serif'],
+                        serif: ['"Noto Serif TC"', 'serif'],
+                    },
+                    boxShadow: {
+                        'warm': '0 10px 30px -5px rgba(200, 62, 59, 0.08)',
+                        'warm-lg': '0 20px 40px -10px rgba(43, 38, 35, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
 
-<section class="wrap section" id="films"><div class="eyebrow">FILMS</div><h2>紀實影音</h2><div class="grid films"><div id="screen"><iframe loading="lazy" title="《阿嬤說我最乖》孝親繪本動畫" src="https://www.youtube-nocookie.com/embed/PHvpI5Bpka0?playsinline=1&rel=0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><h3 id="now" aria-live="polite">《阿嬤說我最乖》孝親繪本動畫</h3></div><aside aria-label="紀實影片片單"><button class="filmPick" aria-pressed="true" data-src="https://www.youtube-nocookie.com/embed/PHvpI5Bpka0?playsinline=1&rel=0"><img loading="lazy" src="https://img.youtube.com/vi/PHvpI5Bpka0/maxresdefault.jpg" alt=""><div><b>目前選取</b><div>《阿嬤說我最乖》孝親繪本動畫</div></div></button>
-<button class="filmPick" aria-pressed="false" data-src="https://www.youtube-nocookie.com/embed/vTcrw1-yWxg?playsinline=1&rel=0"><img loading="lazy" src="https://img.youtube.com/vi/vTcrw1-yWxg/maxresdefault.jpg" alt=""><div><b>▶　播放</b><div>紅鼻子醫生・病房裡的笑聲</div></div></button>
-<button class="filmPick" aria-pressed="false" data-src="https://www.youtube-nocookie.com/embed/KA_RJ7Gybbw?playsinline=1&rel=0"><img loading="lazy" src="https://img.youtube.com/vi/KA_RJ7Gybbw/maxresdefault.jpg" alt=""><div><b>▶　播放</b><div>舞動一家人・祖孫一起跳 K-pop</div></div></button>
-<button class="filmPick" aria-pressed="false" data-src="https://www.youtube-nocookie.com/embed/4vvi2QwUZp8?playsinline=1&rel=0"><img loading="lazy" src="https://img.youtube.com/vi/4vvi2QwUZp8/maxresdefault.jpg" alt=""><div><b>▶　播放</b><div>1919 愛走動・單車環台</div></div></button></aside></div></section>
-<section class="wrap" id="moments"><div class="eyebrow">FIELD NOTES</div><h2>活動相簿</h2><div class="filters" id="tags"></div><div class="gallery"><button data-photo="7"><img loading="lazy" src="https://cdn.phototourl.com/anon/2026-12-15-233fa561-8822-4d6b-b7cb-b4464164eeb8.jpg" alt="全國世代家庭孝親表揚與《阿嬤說我最乖》繪本推廣"></button>
-<button data-photo="8"><img loading="lazy" src="https://cdn.phototourl.com/anon/2026-12-11-275532a2-42fa-4627-ae90-72b4a6eeb6e2.webp" alt="舞動一家人 K-pop 創意舞蹈大賽"></button>
-<button data-photo="9"><img loading="lazy" src="https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg" alt="臺北榮總「紅鼻子醫生」病房陪伴服務"></button>
-<button data-photo="10"><img loading="lazy" src="https://cdn.phototourl.com/anon/2026-12-11-892fc967-a38a-4bf0-b0d6-0bffaf83237c.jpg" alt="1919 陪讀班新鮮鱸魚營養補給計畫"></button>
-<button data-photo="11"><img loading="lazy" src="https://cdn.phototourl.com/anon/2026-12-11-4acf4bd8-6c55-4957-a4dc-f344d402842b.jpg" alt="臺東關山獵人隊「籃海計畫」運動與共學教育"></button>
-<button data-photo="12"><img loading="lazy" src="https://instasize.com/api/image/e4a674c1164f43165d88b3e6735e8b49d44e1c6b213d03b70108212f1ddacea3.jpeg" alt="彰化「憶耆道老服務據點」失智長者與照顧者支持"></button>
-<button data-photo="13"><img loading="lazy" src="https://instasize.com/api/image/5c407e90659b4245ccb626b2b429bb26eae47c08cbbcd0920b13647f1dc46d74.png" alt="南投雙龍及羅娜部落蔬果認購與生計培力"></button>
-<button data-photo="14"><img loading="lazy" src="https://instasize.com/api/image/6455c3e9179826c0d5491c6806b91e02d2215d3d76b25734abe7c58852421000.png" alt="1919 愛走動單車環台及急難家庭關懷"></button></div></section>
-<section class="wrap row reports" id="reports"><div><div class="eyebrow">ANNUAL REPORTS</div><h2>年度公益執行成果</h2><details><summary>基金會成立宗旨</summary><div>2016 年成立，以守護家庭、連結世代為使命，推廣孝親文化，關懷兒童、長者及弱勢家庭。</div></details><details><summary>2016 — 2025 年度報告</summary><div><p>請至原站「基金會資訊」展開年度報告，選擇年份。</p><a class="pill" href="https://sites.google.com/view/ttfb-foundation/" target="_blank" rel="noopener">前往原站查閱 ↗</a></div></details></div></section></main>
-<footer id="contact"><div class="wrap row"><div><a class="brand" href="#top"><svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="瓦城基金會 Logo">
-                            <path d="M50 10 L14 42 C11 45 13 49 17 49 L23 49 L23 82 C23 86 26 89 30 89 L70 89 C74 89 77 86 77 82 L77 49 L83 49 C87 49 89 45 86 42 Z" fill="#FAF7F2"></path>
-                            <path d="M50 76 C50 76 31 62 31 48.5 C31 42 36 37.5 41.5 37.5 C45.2 37.5 48.3 39.6 50 42.5 C51.7 39.6 54.8 37.5 58.5 37.5 C64 37.5 69 42 69 48.5 C69 62 50 76 50 76 Z" fill="#C8161D"></path>
-                            <path d="M84 85 C84 85 78 80.5 78 76.5 C78 74.3 79.7 72.8 81.5 72.8 C82.7 72.8 83.6 73.5 84 74.4 C84.4 73.5 85.3 72.8 86.5 72.8 C88.3 72.8 90 74.3 90 76.5 C90 80.5 84 85 84 85 Z" fill="#FAF7F2"></path>
-                            <path d="M92 71 C92 71 88 68 88 65.2 C88 63.7 89.2 62.6 90.4 62.6 C91.2 62.6 91.8 63.1 92 63.7 C92.2 63.1 92.8 62.6 93.6 62.6 C94.8 62.6 96 63.7 96 65.2 C96 68 92 71 92 71 Z" fill="#FAF7F2"></path>
-                        </svg><div>瓦城泰統慈善基金會<small>TTFB CHARITY FOUNDATION</small></div></a><br><small>© 2026 財團法人瓦城泰統慈善基金會</small></div><div><a href="mailto:ttfb.foundation@gmail.com">ttfb.foundation@gmail.com ↗</a><br><a href="https://www.instagram.com/ttfb_foundation/">Instagram ↗</a><a href="https://www.facebook.com/w55.kelly">Facebook ↗</a><a href="https://www.youtube.com/@ttfbfoundation">YouTube ↗</a></div><a href="#top">回到頂端 ↑</a></div></footer>
-<dialog aria-labelledby="title"><button class="circle" aria-label="關閉">×</button><img alt=""><article><h3 id="title"></h3><div id="body"></div></article></dialog>
-<script>
-const $=s=>document.querySelector(s), photos=["https://instasize.com/api/image/44025cef57cb68b2019c89ebbafaa5ee0fb086aaa73256ae1187cc8783396608.webp","https://cdn.phototourl.com/anon/2026-12-15-729a0ba6-1097-48ce-8df5-041191d7f03a.jpg","https://img.youtube.com/vi/PHvpI5Bpka0/maxresdefault.jpg","https://img.youtube.com/vi/PHvpI5Bpka0/maxresdefault.jpg","https://img.youtube.com/vi/vTcrw1-yWxg/maxresdefault.jpg","https://img.youtube.com/vi/KA_RJ7Gybbw/maxresdefault.jpg","https://img.youtube.com/vi/4vvi2QwUZp8/maxresdefault.jpg","https://cdn.phototourl.com/anon/2026-12-15-233fa561-8822-4d6b-b7cb-b4464164eeb8.jpg","https://cdn.phototourl.com/anon/2026-12-11-275532a2-42fa-4627-ae90-72b4a6eeb6e2.webp","https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg","https://cdn.phototourl.com/anon/2026-12-11-892fc967-a38a-4bf0-b0d6-0bffaf83237c.jpg","https://cdn.phototourl.com/anon/2026-12-11-4acf4bd8-6c55-4957-a4dc-f344d402842b.jpg","https://instasize.com/api/image/e4a674c1164f43165d88b3e6735e8b49d44e1c6b213d03b70108212f1ddacea3.jpeg","https://instasize.com/api/image/5c407e90659b4245ccb626b2b429bb26eae47c08cbbcd0920b13647f1dc46d74.png","https://instasize.com/api/image/6455c3e9179826c0d5491c6806b91e02d2215d3d76b25734abe7c58852421000.png"];
-const slides=[[9,'紅鼻子醫生・臺北榮總'],[8,'舞動一家人・跨世代共舞'],[13,'蔬菜箱・南投部落'],[14,'1919 愛走動・單車環台']];
-let current=0;
-const cover=$('#cover'),play=$('#autoplay'),motion=matchMedia('(prefers-reduced-motion: reduce)');
-let paused=motion.matches,timer,revision=0;
-function schedule(){
- clearTimeout(timer);
- const label=paused?'開始自動輪播':'暫停自動輪播';
- play.textContent=paused?'▶':'Ⅱ';play.title=label;play.setAttribute('aria-label',label);
- $('#caption').setAttribute('aria-live',paused?'polite':'off');
- if(!paused&&!document.hidden)timer=setTimeout(()=>move(1,true),5000);
-}
-function move(n,automatic=false){
- clearTimeout(timer);
- const token=++revision;
- function tryPhoto(step){
-  if(step>=slides.length){schedule();return}
-  const index=(current+n*step+slides.length)%slides.length;
-  const [i,label]=slides[index],img=new Image();
-  img.onerror=()=>{if(token===revision)tryPhoto(step+1)};
-  img.onload=()=>{
-   if(token!==revision)return;
-   if(automatic&&(paused||document.hidden)){schedule();return}
-   document.querySelector('.outgoing')?.remove();
-   if(!motion.matches&&cover.naturalWidth){
-    const last=cover.cloneNode(false);last.removeAttribute('id');last.className='outgoing';last.alt='';last.setAttribute('aria-hidden','true');cover.after(last);setTimeout(()=>last.remove(),800);
-   }
-   current=index;cover.src=img.src;cover.alt=label;
-   $('#caption').textContent='0'+(current+1)+'　／　'+label;schedule();
-  };
-  img.src=photos[i];
- }
- tryPhoto(1);
-}
-play.onclick=()=>{paused=!paused;revision++;schedule()};
-$('#prev').onclick=()=>move(-1);$('#next').onclick=()=>move(1);
-document.addEventListener('visibilitychange',schedule);
-motion.addEventListener('change',()=>{if(motion.matches){paused=true;schedule()}});
-schedule();
-function menu(open){$('#nav').classList.toggle('open',open);$('#menu').setAttribute('aria-expanded',String(open));$('#menu').textContent=open?'×':'☰'}
-$('#menu').onclick=()=>menu(!$('#nav').classList.contains('open'));$('#nav').onclick=()=>menu(false);document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
-const dialog=$('dialog');$('dialog button').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
-function element(tag,text){const el=document.createElement(tag);el.textContent=text;return el}
-function show(i,title,...lines){$('dialog img').src=photos[i];$('dialog img').alt=title;$('#title').textContent=title;$('#body').replaceChildren(...lines.map(x=>element('p',x)));if(!dialog.open)dialog.showModal();dialog.scrollTop=0}
-const all=s=>Array.from(document.querySelectorAll(s));
-const reduce=matchMedia('(prefers-reduced-motion: reduce)');
-const reveal=new IntersectionObserver(entries=>entries.forEach(({isIntersecting,target})=>{if(!isIntersecting)return;target.classList.add('enter');if(target.id==='stats')replay();reveal.unobserve(target)}),{threshold:.05});
-all('section>h2,.about,.films,.timeline,.reports,.gallery').forEach(el=>reveal.observe(el));
-addEventListener('scroll',()=>$('header').classList.toggle('raised',scrollY>30),{passive:true});
-all('.filmPick').forEach(button=>button.onclick=()=>{
- const frame=$('#screen iframe'),name=button.lastElementChild.lastElementChild.textContent;
- all('.filmPick').forEach(b=>{b.setAttribute('aria-pressed',b===button);b.querySelector('b').textContent=b===button?'目前選取':'▶　播放'});
- frame.title=name;frame.loading='eager';frame.src=button.dataset.src+'&autoplay=1';$('#now').textContent=name;
- if(frame.getBoundingClientRect().top<80||frame.getBoundingClientRect().bottom>innerHeight)frame.scrollIntoView({block:'center'});
-});
-const tracks=[['紅鼻子醫生',10,'2016 年起，累計陪伴 25,670 人次。'],['跨世代關懷',10,'從孝親倡議到家庭共舞，八年合辦孝親表揚，表揚 800 戶家庭。'],['急難家庭救助',8,'2018 至 2025 年累計捐贈 885 萬元。'],['彰化失智照護',6,'透過 15 項課程陪伴失智長輩與家人。'],['1919 陪讀班',6,'六年捐贈 16,570 條鱸魚，共 9.2 公噸。'],['部落媽媽培力',3,'2023 年起支持南投雙龍與羅娜部落媽媽。'],['籃海計畫',1,'2025 年認養臺東關山獵人隊，支持孩子練球與共學。']];
-tracks.forEach(([title,years,info],i)=>{const b=element('button',''),bar=element('i','');bar.style.width=years*10+'%';bar.style.background=['#aa3229','#cf893e','#c95345','#aa6072','#d57854','#597651','#466380'][i];b.className='bar';b.append(element('span',title),bar,element('span',years+' 年'));$('#bars').append(b);b.setAttribute('aria-pressed','false');const highlight=()=>{all('.bar').forEach(x=>x.setAttribute('aria-pressed',x===b));$('#fact').textContent=title+' ｜ '+info};b.onclick=b.onmouseenter=b.onfocus=highlight;if(!i)highlight()});
-function count(el){const value=Number(el.dataset.value.replaceAll(',',''));if(reduce.matches||!Number.isFinite(value))return;cancelAnimationFrame(el.frame);const start=performance.now();function step(now){const t=Math.max(0,Math.min(1,(now-start)/1250));el.textContent=Math.round(value*(1-(1-t)**3)).toLocaleString('en-US');if(t<1)el.frame=requestAnimationFrame(step);else el.textContent=el.dataset.value}el.frame=requestAnimationFrame(step)}
-function replay(){all('#stats strong').forEach(count)}$('#replay').onclick=replay;
-function filters(target,selector,labels){const parent=$(target);labels.forEach((text,i)=>{const b=element('button',text);b.setAttribute('aria-pressed',i===0);parent.insertBefore(b,parent.querySelector('#expand'));b.onclick=()=>{parent.querySelectorAll('[aria-pressed]').forEach(x=>x.setAttribute('aria-pressed',x===b));all(selector).forEach(x=>x.hidden=i!==0&&Number(x.dataset.group)!==i);if(target==='#groups')expandLabel()}})}
-const cards=()=>all('.card:not([hidden])>button');function expandLabel(){const open=cards().every(x=>x.getAttribute('aria-expanded')==='true');$('#expand').textContent=open?'全部收合 －':'全部展開 ＋';$('#expand').setAttribute('aria-expanded',open)}
-function toggle(b,open){b.setAttribute('aria-expanded',open);b.nextElementSibling.setAttribute('aria-hidden',!open)}
-$('#expand').onclick=()=>{const open=$('#expand').getAttribute('aria-expanded')!=='true';cards().forEach(x=>toggle(x,open));expandLabel()};
-const photosInView=()=>all('[data-photo]:not([hidden])');
-function lightbox(button){const list=photosInView(),i=list.indexOf(button),n=Number(button.dataset.photo);show(n,button.firstElementChild.alt,['八年合辦全國世代家庭孝親表揚，讓 800 戶家庭的故事被看見。','65 組家庭報名首屆比賽，祖孫一起練舞、登台。','紅鼻子醫生用即興表演陪伴病童、家屬與醫護人員。','六年來，16,570 條新鮮鱸魚送進全臺陪讀班。','籃球場也是教室，關山獵人隊一起練球、一起學習。','在彰化，用音樂、懷舊與肢體活動陪伴長者。','從南投雙龍、羅娜部落，把媽媽種的菜送到各地餐桌。','騎上單車走訪急難家庭，為需要幫助的家庭募款。'][n-7]);const controls=element('div','');controls.className='row';function arrow(delta,label){const a=element('button',label);a.onclick=()=>lightbox(list[(i+delta+list.length)%list.length]);return a}controls.append(arrow(-1,'← 上一張'),element('span',(i+1)+' / '+list.length),arrow(1,'下一張 →'));$('#body').append(controls);dialog.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft')lightbox(list[(i+(e.key==='ArrowRight'?1:-1)+list.length)%list.length])}}
-all('[data-photo]').forEach((b,i)=>{b.dataset.group=[1,1,2,2,2,3,3,3][i];b.onclick=()=>lightbox(b)});
-filters('#tags','[data-photo]',['全部照片','孝親與跨世代','兒童與教育','高齡、部落與急難']);
-filters('#groups','.card',['全部行動','兒童與青少年','跨世代與長者','原鄉與急難家庭']);
-function render(data){const grid=$('#stories'),stats=$('#stats');grid.replaceChildren();stats.replaceChildren();
-for(const {id,photo,title,category,amount,unit,intro,story} of data){const card=element('article',''),b=element('button','');card.className='card';card.dataset.group=[0,2,1,3,2,1,3][id]||0;const img=new Image();img.loading='lazy';img.alt='';img.src=photos[photo];b.append(img,element('small',category),element('h3',title),element('p',intro.split('。')[0]+'。'));const more=element('div',''),body=element('div','');more.className='more';body.append(element('strong',amount+' '+unit),element('p',intro.slice(intro.indexOf('。')+1)),element('p',story));more.append(body);card.append(b,more);toggle(b,false);b.onclick=()=>{toggle(b,b.getAttribute('aria-expanded')!=='true');expandLabel()};grid.append(card);reveal.observe(card)}
-for(const id of [2,1,0,3,6,4]){const row=data.find(x=>x.id===(id||2));if(!row)continue;const amount=id===0?'16,570':id===4?'5':row.amount,unit=id===0?'條鱸魚・陪讀班營養補給':id===4?'年以上・失智照護':row.unit;const block=element('button',''),num=element('strong',amount);num.dataset.value=amount;block.append(num,element('small',unit));block.setAttribute('aria-label',amount+unit+'，重播數字');block.onmouseenter=block.onclick=()=>count(num);stats.append(block)}
-reveal.observe(stats);$('#projects h2').textContent=data.length===6?'六大公益行動':'公益行動';$('#groups button').click()}
-const backup=[
-  {
-    "id": 1,
-    "category": "跨世代家庭",
-    "title": "舞動一家人",
-    "amount": "800",
-    "unit": "戶孝親家庭",
-    "intro": "我們與弘道老人福利基金會連續八年合辦全國世代家庭孝親表揚。嘉義東石的孫女為阿嬤設計「傾蚵仔車」，讓她剖蚵時少彎一點腰。這段故事後來成了繪本與動畫《阿嬤說我最乖》。",
-    "story": "2026 年，首屆「舞動一家人」吸引 65 組家庭報名。連 92 歲的奶奶也加入練舞的行列，和家人一起站上舞台。",
-    "photo": 8
-  },
-  {
-    "id": 2,
-    "category": "兒童健康",
-    "title": "紅鼻子醫生",
-    "amount": "25,670",
-    "unit": "人次病房陪伴",
-    "intro": "從 2016 年起，紅鼻子醫生走進臺北榮總兒童病房。一首即興的小歌、一個由孩子決定結局的遊戲，讓孩子在治療之間，也有機會做回自己。",
-    "story": "2016 至 2025 年，服務對象包括病童、家屬與醫護人員。基金會也連續六年送往 1919 陪讀班共 16,570 條新鮮鱸魚，為孩子補充營養。",
-    "photo": 9
-  },
-  {
-    "id": 3,
-    "category": "原鄉家庭",
-    "title": "部落媽媽的蔬菜箱",
-    "amount": "7,000",
-    "unit": "箱部落蔬果",
-    "intro": "在南投雙龍與羅娜部落，媽媽們從種植、採收到秤重、裝箱，親手把當季蔬菜送上各地家庭的餐桌。",
-    "story": "2023 至 2026 年，基金會與台灣世界展望會合作，串連訂購與配送，讓穩定的銷路支持媽媽留在家鄉工作，陪孩子長大。",
-    "photo": 13
-  },
-  {
-    "id": 4,
-    "category": "高齡照護",
-    "title": "憶耆道老",
-    "amount": "15",
-    "unit": "項陪伴課程",
-    "intro": "在彰化的憶耆道老服務據點，熟悉的老歌、懷舊物件與肢體活動，讓長輩有機會說起自己的故事。",
-    "story": "基金會支持據點超過五年，陪伴失智長輩維持日常互動，也讓家人有時間休息、照顧自己。",
-    "photo": 12
-  },
-  {
-    "id": 5,
-    "category": "青少年培力",
-    "title": "關山獵人隊",
-    "amount": "1",
-    "unit": "支認養球隊",
-    "intro": "2025 年，基金會參與台灣世界展望會「籃海計畫」，認養臺東關山獵人隊。孩子們一起練球，也一起讀書。",
-    "story": "畢業的隊員可以回到球場擔任助教，把當年學到的球技與團隊經驗，傳給下一群孩子。",
-    "photo": 11
-  },
-  {
-    "id": 6,
-    "category": "急難救助",
-    "title": "1919 愛走動",
-    "amount": "885",
-    "unit": "萬元急難救助金",
-    "intro": "當家庭突然失去收入，一份及時的支援，能讓一家人先安頓眼前的生活。2018 至 2025 年，基金會累計捐贈急難救助金 885 萬元。",
-    "story": "我們也參與基督教救助協會的單車環台募款，沿路探訪急難家庭，聽他們說說生活裡最需要幫忙的事。",
-    "photo": 14
-  }
-];
-async function load(){try{const response=await fetch('https://wuopqfyyqvevpztlkskf.supabase.co/rest/v1/foundation_stories?select=id,category,title,amount,unit,intro,story,photo&order=id.asc',{headers:{apikey:'sb_publishable_MN8xb2oLuBZm4gOahDvzBg_8uyn7SU7'},signal:AbortSignal.timeout(5000)});if(!response.ok)throw Error('資料暫時無法讀取');render(await response.json());document.body.dataset.source='supabase'}catch{render(backup);document.body.dataset.source='backup'}}
-load();
-</script></body></html>
+    <style>
+        /* 自訂平滑動畫與微互動 */
+        body {
+            background-color: #FAF7F2;
+            color: #2B2623;
+            overflow-x: hidden;
+        }
+
+        /* 首屏呼吸微動態光影 */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-12px) scale(1.025); }
+        }
+        .animate-float-slow {
+            animation: floatSlow 9s ease-in-out infinite;
+        }
+
+        /* 播放按鈕波紋動畫 */
+        @keyframes pulseRing {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            70% { transform: scale(1.45); opacity: 0; }
+            100% { transform: scale(1.45); opacity: 0; }
+        }
+        .play-ring::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 9999px;
+            background-color: #C83E3B;
+            z-index: -1;
+            animation: pulseRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+        }
+
+        /* 全站捲動進場動畫 (Scroll Reveal) */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal-up.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 數據卡片數字彈跳強調 */
+        @keyframes popNumber {
+            0% { transform: scale(1); }
+            40% { transform: scale(1.1); color: #C83E3B; }
+            100% { transform: scale(1); }
+        }
+        .number-pop {
+            animation: popNumber 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* 照片藝廊篩選過渡效果 */
+        .gallery-item {
+            transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .gallery-item.hidden-item {
+            opacity: 0;
+            transform: scale(0.92);
+            pointer-events: none;
+            position: absolute;
+            visibility: hidden;
+        }
+
+        /* 模擬影片播放器進度條動畫 */
+        @keyframes videoProgress {
+            0% { width: 0%; }
+            100% { width: 100%; }
+        }
+        .sim-video-playing .sim-progress-bar {
+            animation: videoProgress 25s linear infinite;
+        }
+
+        /* 折疊面板平滑展開 */
+        .accordion-content {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.35s ease-out;
+        }
+        .accordion-item.active .accordion-content {
+            grid-template-rows: 1fr;
+        }
+        .accordion-inner {
+            overflow: hidden;
+        }
+        .accordion-item.active .accordion-chevron {
+            transform: rotate(180deg);
+        }
+
+        /* 六大行動細節展開區 */
+        .mission-detail-panel {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.35s ease-out;
+        }
+        .mission-card.expanded .mission-detail-panel {
+            grid-template-rows: 1fr;
+        }
+        .mission-detail-inner {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-brand-red selection:text-white">
+
+    <!-- ==================== 1. 頂部固定導覽列 (Sticky Navbar) ==================== -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-brand-cream/92 backdrop-blur-md border-b border-brand-charcoal/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- 品牌 Logo -->
+                <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="w-12 h-12 rounded-2xl overflow-hidden shadow-warm group-hover:scale-105 transition-transform shrink-0 bg-[#C8161D] flex items-center justify-center p-1.5">
+                        <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="瓦城基金會 Logo">
+                            <path d="M50 10 L14 42 C11 45 13 49 17 49 L23 49 L23 82 C23 86 26 89 30 89 L70 89 C74 89 77 86 77 82 L77 49 L83 49 C87 49 89 45 86 42 Z" fill="#FAF7F2"/>
+                            <path d="M50 76 C50 76 31 62 31 48.5 C31 42 36 37.5 41.5 37.5 C45.2 37.5 48.3 39.6 50 42.5 C51.7 39.6 54.8 37.5 58.5 37.5 C64 37.5 69 42 69 48.5 C69 62 50 76 50 76 Z" fill="#C8161D"/>
+                            <path d="M84 85 C84 85 78 80.5 78 76.5 C78 74.3 79.7 72.8 81.5 72.8 C82.7 72.8 83.6 73.5 84 74.4 C84.4 73.5 85.3 72.8 86.5 72.8 C88.3 72.8 90 74.3 90 76.5 C90 80.5 84 85 84 85 Z" fill="#FAF7F2"/>
+                            <path d="M92 71 C92 71 88 68 88 65.2 C88 63.7 89.2 62.6 90.4 62.6 C91.2 62.6 91.8 63.1 92 63.7 C92.2 63.1 92.8 62.6 93.6 62.6 C94.8 62.6 96 63.7 96 65.2 C96 68 92 71 92 71 Z" fill="#FAF7F2"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="block font-serif text-lg sm:text-xl font-bold tracking-wide text-brand-charcoal">瓦城泰統慈善基金會</span>
+                        <span class="block text-[11px] tracking-widest text-brand-muted uppercase">TTFB Charity Foundation • Est. 2016</span>
+                    </div>
+                </a>
+
+                <!-- 桌面版導覽選單 -->
+                <nav class="hidden lg:flex items-center space-x-7">
+                    <a href="#mission-values" class="nav-link text-sm font-medium text-brand-charcoal hover:text-brand-red transition-colors py-2">核心使命</a>
+                    <a href="#impact-data" class="nav-link text-sm font-medium text-brand-charcoal hover:text-brand-red transition-colors py-2">十年數據</a>
+                    <a href="#six-actions" class="nav-link text-sm font-medium text-brand-charcoal hover:text-brand-red transition-colors py-2">六大行動</a>
+                    <a href="#documentary" class="nav-link text-sm font-medium text-brand-charcoal hover:text-brand-red transition-colors py-2">紀實影音</a>
+                    <a href="#gallery" class="nav-link text-sm font-medium text-brand-charcoal hover:text-brand-red transition-colors py-2">溫暖瞬間</a>
+                    <a href="#transparency" class="nav-link text-sm font-medium text-brand-charcoal hover:text-brand-red transition-colors py-2">基金會資訊</a>
+                    <a href="#footer" class="px-5 py-2.5 rounded-full bg-brand-red text-white text-sm font-medium hover:bg-brand-coral transition-all shadow-warm hover:shadow-md active:scale-95">
+                        聯絡我們
+                    </a>
+                </nav>
+
+                <!-- 手機版漢堡按鈕 -->
+                <button id="mobile-menu-btn" aria-label="開啟選單" class="lg:hidden p-2.5 rounded-xl text-brand-charcoal hover:bg-brand-sand transition-colors">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- 手機版展開抽屜選單 -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-brand-cream border-b border-brand-charcoal/10 px-6 pt-2 pb-6 space-y-2 shadow-lg">
+            <a href="#mission-values" class="mobile-nav-link block py-2.5 text-base font-medium text-brand-charcoal hover:text-brand-red border-b border-brand-charcoal/5">核心使命</a>
+            <a href="#impact-data" class="mobile-nav-link block py-2.5 text-base font-medium text-brand-charcoal hover:text-brand-red border-b border-brand-charcoal/5">十年數據</a>
+            <a href="#six-actions" class="mobile-nav-link block py-2.5 text-base font-medium text-brand-charcoal hover:text-brand-red border-b border-brand-charcoal/5">六大行動</a>
+            <a href="#documentary" class="mobile-nav-link block py-2.5 text-base font-medium text-brand-charcoal hover:text-brand-red border-b border-brand-charcoal/5">紀實影音</a>
+            <a href="#gallery" class="mobile-nav-link block py-2.5 text-base font-medium text-brand-charcoal hover:text-brand-red border-b border-brand-charcoal/5">溫暖瞬間</a>
+            <a href="#transparency" class="mobile-nav-link block py-2.5 text-base font-medium text-brand-charcoal hover:text-brand-red">基金會資訊</a>
+        </div>
+    </header>
+
+    <!-- ==================== 2. 首屏主視覺 (Hero Section + 動態數據膠囊) ==================== -->
+    <section id="top" class="relative min-h-[92vh] flex items-center pt-20 overflow-hidden bg-[#FCECEB]">
+        <div class="absolute inset-0 z-0">
+            <img 
+                src="https://instasize.com/api/image/44025cef57cb68b2019c89ebbafaa5ee0fb086aaa73256ae1187cc8783396608.webp" 
+                onerror="this.src='https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=1920&q=80'"
+                alt="守護家庭、連結世代 — 瓦城泰統慈善基金會" 
+                class="w-full h-full object-cover object-center animate-float-slow"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-[#FDF4F3]/95 via-[#FDF4F3]/82 to-transparent lg:w-[68%]"></div>
+            <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-brand-cream via-brand-cream/70 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-18 w-full">
+            <div class="max-w-xl lg:max-w-2xl space-y-6">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/85 backdrop-blur-md border border-brand-red/20 text-brand-red text-xs sm:text-sm font-bold tracking-wider shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-brand-red animate-pulse"></span>
+                    成立於 2016 年 • 親力親為，讓愛成為行動
+                </div>
+
+                <h1 class="font-serif text-3xl sm:text-5xl lg:text-[54px] font-bold text-brand-charcoal leading-[1.22] tracking-tight">
+                    守護家庭、連結世代<br>
+                    <span class="text-brand-red">讓愛成為日常行動</span>
+                </h1>
+
+                <p class="text-base sm:text-xl text-brand-charcoal/85 leading-relaxed font-normal max-w-lg">
+                    自 2016 年成立以來，推廣孝親文化、關懷兒童、長者與弱勢家庭，讓溫暖與希望持續延續。
+                </p>
+
+                <!-- 引導按鈕 (CTA) -->
+                <div class="pt-2 flex flex-wrap items-center gap-4">
+                    <a href="#impact-data" class="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-brand-red hover:bg-brand-coral text-white font-medium text-base transition-all shadow-lg hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0">
+                        <span>看見我們的十年行動</span>
+                        <i data-lucide="arrow-down-right" class="w-5 h-5"></i>
+                    </a>
+                    
+                    <a href="#documentary" class="inline-flex items-center gap-3 px-7 py-4 rounded-full bg-white/90 hover:bg-white backdrop-blur-md border border-brand-charcoal/15 text-brand-charcoal font-medium text-base transition-all shadow-sm hover:-translate-y-0.5">
+                        <span class="w-7 h-7 rounded-full bg-brand-red text-white flex items-center justify-center">
+                            <i data-lucide="play" class="w-3.5 h-3.5 fill-current ml-0.5"></i>
+                        </span>
+                        <span>觀看影像紀錄</span>
+                    </a>
+                </div>
+
+                <!-- 首屏動態數據膠囊 -->
+                <div class="pt-4 grid grid-cols-3 gap-3 sm:gap-4 max-w-lg">
+                    <div class="bg-white/85 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 border border-brand-charcoal/10 shadow-warm hover:-translate-y-0.5 transition-transform">
+                        <div class="flex items-baseline gap-1">
+                            <span class="hero-counter font-serif text-2xl sm:text-3xl font-bold text-brand-red" data-target="10">0</span>
+                            <span class="text-xs sm:text-sm font-bold text-brand-charcoal">年</span>
+                        </div>
+                        <p class="text-[11px] sm:text-xs text-brand-muted mt-0.5">持續深耕陪伴</p>
+                    </div>
+                    <div class="bg-white/85 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 border border-brand-charcoal/10 shadow-warm hover:-translate-y-0.5 transition-transform">
+                        <div class="flex items-baseline gap-0.5">
+                            <span class="hero-counter font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal" data-target="25670">0</span>
+                            <span class="text-xs sm:text-sm font-bold text-brand-red">+</span>
+                        </div>
+                        <p class="text-[11px] sm:text-xs text-brand-muted mt-0.5">病房陪伴人次</p>
+                    </div>
+                    <div class="bg-white/85 backdrop-blur-md rounded-2xl p-3.5 sm:p-4 border border-brand-charcoal/10 shadow-warm hover:-translate-y-0.5 transition-transform">
+                        <div class="flex items-baseline gap-1">
+                            <span class="hero-counter font-serif text-2xl sm:text-3xl font-bold text-brand-gold" data-target="800">0</span>
+                            <span class="text-xs sm:text-sm font-bold text-brand-charcoal">戶</span>
+                        </div>
+                        <p class="text-[11px] sm:text-xs text-brand-muted mt-0.5">孝親楷模家庭</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. 核心使命、執行長的話與三項公益實踐價值 ==================== -->
+    <section id="mission-values" class="py-16 sm:py-24 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- 核心使命引言區 -->
+            <div class="reveal-up bg-white rounded-3xl p-8 sm:p-12 shadow-warm border border-brand-charcoal/5 mb-10 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-64 h-64 bg-brand-light rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+                <div class="relative z-10 max-w-3xl mx-auto text-center space-y-5">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-brand-light text-brand-red text-xs font-bold tracking-widest uppercase">
+                        CORE MISSION • 成立於 2016 年
+                    </span>
+                    <h2 class="font-serif text-2xl sm:text-3xl font-bold text-brand-charcoal leading-snug">
+                        「愛不是抽象的名詞，而是一個需要付諸行動的動詞。」
+                    </h2>
+                    <p class="text-brand-charcoal/85 text-base sm:text-lg leading-relaxed">
+                        瓦城基金會成立於2016年，以「守護家庭、連結世代」為核心使命，推廣孝親文化，促進不同世代的理解與陪伴，讓愛成為日常行動。我們持續關懷兒童、長者及弱勢家庭，攜手社會各界，回應家庭需要，讓更多人獲得支持，讓溫暖與希望延續。
+                    </p>
+                </div>
+            </div>
+
+            <!-- 執行長的話（放大肖像與文字左右並排） -->
+            <div class="reveal-up bg-white rounded-3xl p-7 sm:p-10 lg:p-12 shadow-warm border border-brand-charcoal/5 mb-12 relative overflow-hidden">
+                <div class="absolute bottom-0 right-0 w-72 h-72 bg-amber-50/70 rounded-full blur-3xl translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+                <div class="relative z-10 max-w-5xl mx-auto">
+                    <div class="flex flex-col md:flex-row items-center md:items-start gap-7 lg:gap-10">
+                        <!-- 左側：放大後的執行長照片與職銜 -->
+                        <div class="flex flex-col items-center text-center shrink-0">
+                            <div class="w-44 h-52 sm:w-52 sm:h-64 lg:w-56 lg:h-72 rounded-3xl overflow-hidden shadow-warm-lg border-4 border-brand-light bg-brand-sand">
+                                <img 
+                                    src="https://cdn.phototourl.com/anon/2026-12-15-729a0ba6-1097-48ce-8df5-041191d7f03a.jpg" 
+                                    onerror="this.src='https://cdn.phototourl.com/anon/2026-12-15-729a0ba6-1097-48ce-8df5-041191d7f03a.jpg'"
+                                    alt="瓦城泰統慈善基金會 吳丹鳳執行長" 
+                                    class="w-full h-full object-cover object-top"
+                                >
+                            </div>
+                            <div class="mt-3.5">
+                                <p class="font-serif text-base sm:text-lg font-bold text-brand-charcoal">吳丹鳳 Kelly Woo</p>
+                                <p class="text-xs text-brand-muted mt-0.5">財團法人瓦城泰統慈善基金會 執行長</p>
+                            </div>
+                        </div>
+
+                        <!-- 右側：引言標題與完整內文 -->
+                        <div class="flex-1 space-y-5">
+                            <div class="pb-5 border-b border-brand-charcoal/10 space-y-2.5 text-center md:text-left">
+                                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-light text-brand-red text-xs font-bold tracking-widest uppercase">
+                                    <i data-lucide="quote" class="w-3.5 h-3.5"></i>
+                                    <span>MESSAGE FROM THE CEO • 執行長的話</span>
+                                </div>
+                                <h3 class="font-serif text-xl sm:text-2xl lg:text-[26px] font-bold text-brand-charcoal leading-snug">
+                                    「公益不是遠距離的捐助，而是彎下腰、走進現場的真實陪伴。」
+                                </h3>
+                            </div>
+
+                            <div class="space-y-4 text-brand-charcoal/85 text-sm sm:text-base leading-relaxed">
+                                <p>
+                                    瓦城泰統集團三十多年來始終相信，餐桌是凝聚家人情感最溫暖的起點。2016 年我們成立瓦城泰統慈善基金會，正是希望把這份對「家」的重視延伸到社會每一個角落——無論是病房裡需要笑容的孩子、偏鄉努力長大的青少年、在部落耕耘生計的媽媽，或是默默承擔照顧壓力的長者與家庭，都能感受到有人與他們並肩同行。
+                                </p>
+                                <p>
+                                    這十年來，我們堅持「持續性、普及性、積極性與創新性」三個核心原則：從連續八年推動孝親表揚與跨世代共舞、六年為陪讀班孩子送上產地直送的營養鱸魚，到親自踏上單車環台募款與走進南投部落協助產銷，我們希望公益不只是單次的資源給予，而是陪伴每一個家庭長出自立與希望的力量。
+                                </p>
+                                <p>
+                                    未來，瓦城基金會將繼續用雙腳走進第一線、用行動連結不同世代，誠摯邀請您與我們一起，讓關懷成為彼此生活中的日常。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 三項公益實踐價值卡片 -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 價值 1：持續性 -->
+                <div class="reveal-up bg-white rounded-3xl p-7 shadow-warm border border-brand-charcoal/5 hover:-translate-y-1.5 transition-all duration-300" style="transition-delay: 80ms;">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-red flex items-center justify-center">
+                            <i data-lucide="calendar-heart" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-brand-light text-brand-red text-xs font-bold">持續性</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-brand-charcoal mb-2">
+                        不是一次捐助，而是長期陪伴
+                    </h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">
+                        十年深耕需要時間累積的公益行動，從病房陪伴、孝親表揚到營養補給，持續累積真實改變。
+                    </p>
+                </div>
+
+                <!-- 價值 2：普及性 -->
+                <div class="reveal-up bg-white rounded-3xl p-7 shadow-warm border border-brand-charcoal/5 hover:-translate-y-1.5 transition-all duration-300" style="transition-delay: 160ms;">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-50 text-brand-gold flex items-center justify-center">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-amber-50 text-brand-gold text-xs font-bold">普及性</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-brand-charcoal mb-2">
+                        守護個人，更守住背後的家庭
+                    </h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">
+                        服務跨越兒童、青年、成人與長者全生命週期，建立跨世代與跨地域的家庭支持網絡。
+                    </p>
+                </div>
+
+                <!-- 價值 3：積極性與創新性 -->
+                <div class="reveal-up bg-white rounded-3xl p-7 shadow-warm border border-brand-charcoal/5 hover:-translate-y-1.5 transition-all duration-300" style="transition-delay: 240ms;">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-rose-50 text-brand-coral flex items-center justify-center">
+                            <i data-lucide="sprout" class="w-6 h-6"></i>
+                        </div>
+                        <span class="px-3 py-1 rounded-full bg-rose-50 text-brand-coral text-xs font-bold">積極性與創新性</span>
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-brand-charcoal mb-2">
+                        從給予資源走向自立與培力
+                    </h3>
+                    <p class="text-brand-muted text-sm leading-relaxed">
+                        結合餐飲專業、繪本動畫、K-pop共舞與產銷整合，陪伴受助家庭與孩子重新掌握未來。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. 大數據影響力看板 ==================== -->
+    <section id="impact-data" class="py-16 sm:py-24 bg-brand-sand/75 border-y border-brand-charcoal/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal-up flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-brand-red font-bold text-sm tracking-widest uppercase block mb-2">10 YEARS OF REAL IMPACT</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal">十年行動量化成果</h2>
+                    <p class="text-xs sm:text-sm text-brand-muted mt-1.5">將滑鼠移至任一張數據卡片上，或點擊右側按鈕可隨時重播數字跳動</p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 self-start md:self-auto">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-brand-charcoal/10 text-xs font-medium text-brand-muted shadow-sm">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-red"></i>
+                        <span>統計區間：2016 年成立至今</span>
+                    </div>
+                    <button onclick="replayImpactCounters(this)" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-brand-red hover:bg-brand-coral text-white text-xs font-bold shadow-warm transition-all active:scale-95">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                        <span>重播數據跳動</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 mb-10">
+                <div onmouseenter="bounceSingleCounter(this)" class="reveal-up impact-card group bg-white rounded-3xl p-6 shadow-warm border border-brand-charcoal/5 hover:border-brand-red/30 hover:-translate-y-1.5 transition-all duration-300 cursor-default">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-light text-brand-red flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="smile" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-brand-cream text-brand-muted">2016–2025 累計</span>
+                    </div>
+                    <p class="text-sm font-medium text-brand-muted">紅鼻子醫生病房陪伴服務</p>
+                    <div class="mt-1.5 flex items-baseline gap-1.5">
+                        <span class="counter-value inline-block font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal transition-colors" data-target="25670">0</span>
+                        <span class="text-brand-red font-bold text-base">+ 人次</span>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-2.5 pt-2.5 border-t border-brand-charcoal/5">
+                        守護臺北榮總病童、家屬與第一線醫護（2025年約 3,000 人次）
+                    </p>
+                </div>
+
+                <div onmouseenter="bounceSingleCounter(this)" class="reveal-up impact-card group bg-white rounded-3xl p-6 shadow-warm border border-brand-charcoal/5 hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-300 cursor-default" style="transition-delay: 60ms;">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-50 text-brand-gold flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="award" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-brand-cream text-brand-muted">連續 8 年表揚</span>
+                    </div>
+                    <p class="text-sm font-medium text-brand-muted">全國世代家庭孝親楷模</p>
+                    <div class="mt-1.5 flex items-baseline gap-1.5">
+                        <span class="counter-value inline-block font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal transition-colors" data-target="800">0</span>
+                        <span class="text-brand-gold font-bold text-base">戶家庭</span>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-2.5 pt-2.5 border-t border-brand-charcoal/5">
+                        延伸《阿嬤說我最乖》繪本動畫；2026 K-pop 大賽 65 組家庭報名
+                    </p>
+                </div>
+
+                <div onmouseenter="bounceSingleCounter(this)" class="reveal-up impact-card group bg-white rounded-3xl p-6 shadow-warm border border-brand-charcoal/5 hover:border-brand-coral/40 hover:-translate-y-1.5 transition-all duration-300 cursor-default" style="transition-delay: 120ms;">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-rose-50 text-brand-coral flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="utensils" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-brand-cream text-brand-muted">連續 6 年捐贈</span>
+                    </div>
+                    <p class="text-sm font-medium text-brand-muted">1919 陪讀班新鮮鱸魚補給</p>
+                    <div class="mt-1.5 flex items-baseline gap-1.5">
+                        <span class="counter-value inline-block font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal transition-colors" data-target="16570">0</span>
+                        <span class="text-brand-coral font-bold text-base">條（9.2 公噸）</span>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-2.5 pt-2.5 border-t border-brand-charcoal/5">
+                        近 2,000 箱產地直送新鮮鱸魚，為經濟弱勢兒少補充蛋白質
+                    </p>
+                </div>
+
+                <div onmouseenter="bounceSingleCounter(this)" class="reveal-up impact-card group bg-white rounded-3xl p-6 shadow-warm border border-brand-charcoal/5 hover:border-emerald-600/30 hover:-translate-y-1.5 transition-all duration-300 cursor-default" style="transition-delay: 180ms;">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="shopping-basket" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-brand-cream text-brand-muted">2023–2026 累計</span>
+                    </div>
+                    <p class="text-sm font-medium text-brand-muted">南投雙龍與羅娜部落蔬果認購</p>
+                    <div class="mt-1.5 flex items-baseline gap-1.5">
+                        <span class="counter-value inline-block font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal transition-colors" data-target="7000">0</span>
+                        <span class="text-emerald-700 font-bold text-base">箱蔬果</span>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-2.5 pt-2.5 border-t border-brand-charcoal/5">
+                        整合行銷與物流資源，支持原鄉媽媽逐步建立穩定生計
+                    </p>
+                </div>
+
+                <div onmouseenter="bounceSingleCounter(this)" class="reveal-up impact-card group bg-white rounded-3xl p-6 shadow-warm border border-brand-charcoal/5 hover:border-brand-red/30 hover:-translate-y-1.5 transition-all duration-300 cursor-default" style="transition-delay: 240ms;">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-brand-light text-brand-red flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="heart-handshake" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-brand-cream text-brand-muted">2018–2025 累計</span>
+                    </div>
+                    <p class="text-sm font-medium text-brand-muted">急難救助金與單車環台募款</p>
+                    <div class="mt-1.5 flex items-baseline gap-1.5">
+                        <span class="counter-value inline-block font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal transition-colors" data-target="885">0</span>
+                        <span class="text-brand-red font-bold text-base">萬元</span>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-2.5 pt-2.5 border-t border-brand-charcoal/5">
+                        含單車環台募款 650 萬元及捐贈 100 箱乾拌麵陪伴低谷家庭
+                    </p>
+                </div>
+
+                <div onmouseenter="bounceSingleCounter(this)" class="reveal-up impact-card group bg-white rounded-3xl p-6 shadow-warm border border-brand-charcoal/5 hover:border-brand-gold/40 hover:-translate-y-1.5 transition-all duration-300 cursor-default" style="transition-delay: 300ms;">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-amber-50 text-brand-gold flex items-center justify-center group-hover:scale-110 transition-transform">
+                            <i data-lucide="hand-heart" class="w-5 h-5"></i>
+                        </div>
+                        <span class="text-xs font-medium px-2.5 py-1 rounded-full bg-brand-cream text-brand-muted">持續深耕據點</span>
+                    </div>
+                    <p class="text-sm font-medium text-brand-muted">彰化憶耆道老失智照護據點</p>
+                    <div class="mt-1.5 flex items-baseline gap-1.5">
+                        <span class="counter-value inline-block font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal transition-colors" data-target="5">0</span>
+                        <span class="text-brand-gold font-bold text-base">年以上</span>
+                    </div>
+                    <p class="text-xs text-brand-muted mt-2.5 pt-2.5 border-t border-brand-charcoal/5">
+                        15 項延緩失智課程陪伴彰化長者，並提供家庭照顧者喘息支持
+                    </p>
+                </div>
+            </div>
+
+            <!-- 六大公益行動版圖分佈圖表 -->
+            <div class="reveal-up bg-white rounded-3xl p-6 sm:p-8 shadow-warm border border-brand-charcoal/5">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-4 space-y-3">
+                        <span class="inline-block px-3 py-1 rounded-full bg-brand-light text-brand-red text-xs font-bold">
+                            TIMELINE & DEPTH
+                        </span>
+                        <h3 class="font-serif text-2xl font-bold text-brand-charcoal">各專案持續推動年數</h3>
+                        <p class="text-sm text-brand-muted leading-relaxed">
+                            我們依據家庭在不同生命階段的需要，長期投入陪伴，將游標移至右側長條圖可檢視各專案具體成果。
+                        </p>
+                    </div>
+
+                    <div class="lg:col-span-8">
+                        <div class="bg-brand-cream/60 rounded-2xl p-4 sm:p-5 border border-brand-charcoal/5">
+                            <div class="h-[280px] w-full">
+                                <canvas id="pillarsChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. 六大具體公益行動 ==================== -->
+    <section id="six-actions" class="py-16 sm:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal-up text-center max-w-2xl mx-auto mb-8">
+                <span class="text-brand-red font-bold text-sm tracking-widest uppercase block mb-2">SIX CONCRETE ACTIONS</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal">六大具體公益行動</h2>
+                <p class="text-brand-muted text-sm sm:text-base mt-2">
+                    可依服務對象篩選行動專案，或一鍵展開閱讀所有完整專案故事。
+                </p>
+            </div>
+
+            <div class="reveal-up flex flex-col sm:flex-row items-center justify-between gap-4 mb-8 bg-white/70 p-3 rounded-2xl border border-brand-charcoal/5">
+                <div class="flex flex-wrap justify-center gap-2" role="group" aria-label="六大行動服務對象篩選">
+                    <button onclick="filterActions('all', this)" class="action-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-brand-red text-white shadow-sm transition-all">
+                        全部行動 (6)
+                    </button>
+                    <button onclick="filterActions('youth', this)" class="action-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-brand-cream text-brand-charcoal hover:bg-brand-sand transition-all">
+                        兒童與青少年
+                    </button>
+                    <button onclick="filterActions('elder', this)" class="action-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-brand-cream text-brand-charcoal hover:bg-brand-sand transition-all">
+                        跨世代與長者
+                    </button>
+                    <button onclick="filterActions('family', this)" class="action-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-brand-cream text-brand-charcoal hover:bg-brand-sand transition-all">
+                        原鄉與急難家庭
+                    </button>
+                </div>
+
+                <button id="toggle-all-actions-btn" onclick="toggleAllMissionCards()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-charcoal hover:bg-brand-red text-white text-xs sm:text-sm font-medium transition-colors shrink-0">
+                    <i data-lucide="chevrons-down" class="w-4 h-4"></i>
+                    <span>全部展開細節</span>
+                </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-5" id="six-actions-grid">
+                <!-- 行動 1 -->
+                <div data-group="elder" class="mission-card bg-white rounded-3xl p-6 sm:p-7 shadow-warm border border-brand-charcoal/5 transition-all duration-300 hover:border-brand-red/25">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-red flex items-center justify-center shrink-0">
+                                <i data-lucide="heart" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-brand-red tracking-wider">行動一 • 跨世代連結</span>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-brand-charcoal mt-0.5">倡議孝親文化，重新連結跨世代家庭</h3>
+                            </div>
+                        </div>
+                        <button onclick="toggleMissionCard(this)" aria-label="展開或收合細節" class="p-2 rounded-full bg-brand-cream hover:bg-brand-light text-brand-charcoal transition-colors shrink-0">
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    
+                    <p class="text-sm text-brand-muted mt-3.5 leading-relaxed">
+                        連續八年表揚 <strong class="text-brand-charcoal">800 戶孝親家庭</strong>，並延伸為《阿嬤說我最乖》繪本動畫與 2026「舞動一家人 K-pop 創意舞蹈大賽」。
+                    </p>
+
+                    <div class="mission-detail-panel">
+                        <div class="mission-detail-inner">
+                            <div class="mt-4 pt-4 border-t border-brand-charcoal/10 space-y-3 text-sm text-brand-charcoal/85">
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 嘉義東石祖孫「傾蚵仔車」與《阿嬤說我最乖》繪本動畫</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        2017年表揚嘉義東石剖蚵阿嬤李張金鳳與孫女翁鈺婷，孫女運用設計專業為阿嬤打造減輕腰部負擔的「傾蚵仔車」。2022年基金會與格林文化創辦人郝廣才合作改編為首本孝親繪本《阿嬤說我最乖》及動畫，邀請藝人公益獻聲。
+                                    </p>
+                                </div>
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 2026 首屆「舞動一家人 K-pop 創意舞蹈大賽」</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        鼓勵祖孫、親子一起練舞登臺，首屆吸引 <strong class="text-brand-charcoal">65 組家庭</strong>報名（含 92 歲奶奶與家人共同參賽），其中 <strong class="text-brand-charcoal">30 組家庭</strong>晉級 2026 年 9 月 12 日決賽。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 行動 2 -->
+                <div data-group="youth" class="mission-card bg-white rounded-3xl p-6 sm:p-7 shadow-warm border border-brand-charcoal/5 transition-all duration-300 hover:border-brand-coral/30">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-rose-50 text-brand-coral flex items-center justify-center shrink-0">
+                                <i data-lucide="baby" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-brand-coral tracking-wider">行動二 • 兒童健康守護</span>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-brand-charcoal mt-0.5">守護兒童健康，陪伴病童與弱勢兒少家庭</h3>
+                            </div>
+                        </div>
+                        <button onclick="toggleMissionCard(this)" aria-label="展開或收合細節" class="p-2 rounded-full bg-brand-cream hover:bg-brand-light text-brand-charcoal transition-colors shrink-0">
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    
+                    <p class="text-sm text-brand-muted mt-3.5 leading-relaxed">
+                        紅鼻子醫生累計服務 <strong class="text-brand-charcoal">25,670 人次</strong>，並連續六年捐贈 <strong class="text-brand-charcoal">16,570 條新鮮鱸魚</strong>（9.2公噸）守護弱勢兒少營養。
+                    </p>
+
+                    <div class="mission-detail-panel">
+                        <div class="mission-detail-inner">
+                            <div class="mt-4 pt-4 border-t border-brand-charcoal/10 space-y-3 text-sm text-brand-charcoal/85">
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 臺北榮總「紅鼻子醫生」病房陪伴服務（2016年起至今）</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        透過表演與互動舒緩兒童癌症及重症病房治療焦慮，同時關懷病童家屬與第一線醫護人員。2025年單年服務約 3,000 人次，2016–2025年累計服務約 <strong class="text-brand-charcoal">25,670 人次</strong>。
+                                    </p>
+                                </div>
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 1919 陪讀班鱸魚營養補給計畫（2020–2025 連續六年）</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        結合餐飲食材專業，產地直送新鮮鱸魚至全臺陪讀班，六年累計捐贈 <strong class="text-brand-charcoal">16,570 條</strong>（近 2,000 箱、總重達 <strong class="text-brand-charcoal">9.2 公噸</strong>）。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 行動 3 -->
+                <div data-group="youth" class="mission-card bg-white rounded-3xl p-6 sm:p-7 shadow-warm border border-brand-charcoal/5 transition-all duration-300 hover:border-brand-gold/30">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-amber-50 text-brand-gold flex items-center justify-center shrink-0">
+                                <i data-lucide="trophy" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-brand-gold tracking-wider">行動三 • 偏鄉青少年培力</span>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-brand-charcoal mt-0.5">結合運動與教育，擴大偏鄉孩子的人生選擇</h3>
+                            </div>
+                        </div>
+                        <button onclick="toggleMissionCard(this)" aria-label="展開或收合細節" class="p-2 rounded-full bg-brand-cream hover:bg-brand-light text-brand-charcoal transition-colors shrink-0">
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    
+                    <p class="text-sm text-brand-muted mt-3.5 leading-relaxed">
+                        自2025年起以「一隊一認養」全額支持世界展望會「籃海計畫」<strong class="text-brand-charcoal">臺東關山獵人隊</strong>，透過籃球與共學培力青少年。
+                    </p>
+
+                    <div class="mission-detail-panel">
+                        <div class="mission-detail-inner">
+                            <div class="mt-4 pt-4 border-t border-brand-charcoal/10 space-y-3 text-sm text-brand-charcoal/85">
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 運動與共學雙軌並進，建立「返隊助教」傳承機制</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        透過團隊訓練培養孩子的自信、紀律、責任感與學習動機，並建立畢業學員返隊擔任助教的制度，讓曾經被陪伴的孩子，未來也有能力成為陪伴下一代的人。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 行動 4 -->
+                <div data-group="elder" class="mission-card bg-white rounded-3xl p-6 sm:p-7 shadow-warm border border-brand-charcoal/5 transition-all duration-300 hover:border-brand-red/25">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-brand-light text-brand-red flex items-center justify-center shrink-0">
+                                <i data-lucide="hand-heart" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-brand-red tracking-wider">行動四 • 高齡與照顧者支持</span>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-brand-charcoal mt-0.5">支持失智家庭，守護長者也支持照顧者</h3>
+                            </div>
+                        </div>
+                        <button onclick="toggleMissionCard(this)" aria-label="展開或收合細節" class="p-2 rounded-full bg-brand-cream hover:bg-brand-light text-brand-charcoal transition-colors shrink-0">
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    
+                    <p class="text-sm text-brand-muted mt-3.5 leading-relaxed">
+                        持續 <strong class="text-brand-charcoal">5 年以上</strong>支持彰化「憶耆道老服務據點」，以 15 項延緩課程陪伴長者並為照顧者提供喘息支持。
+                    </p>
+
+                    <div class="mission-detail-panel">
+                        <div class="mission-detail-inner">
+                            <div class="mt-4 pt-4 border-t border-brand-charcoal/10 space-y-3 text-sm text-brand-charcoal/85">
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 15 項延緩失智課程，陪伴 16 位長者與家屬</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        透過多元懷舊、音樂與肢體互動課程，協助 16 位失智長者維持人際互動與生活功能，同時讓長期承擔照顧壓力的家庭照顧者獲得適切的情感支持與喘息空間。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 行動 5 -->
+                <div data-group="family" class="mission-card bg-white rounded-3xl p-6 sm:p-7 shadow-warm border border-brand-charcoal/5 transition-all duration-300 hover:border-emerald-600/30">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                                <i data-lucide="sprout" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-emerald-700 tracking-wider">行動五 • 原鄉家庭生計培力</span>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-brand-charcoal mt-0.5">陪伴原鄉媽媽自立，讓公益從給予走向培力</h3>
+                            </div>
+                        </div>
+                        <button onclick="toggleMissionCard(this)" aria-label="展開或收合細節" class="p-2 rounded-full bg-brand-cream hover:bg-brand-light text-brand-charcoal transition-colors shrink-0">
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    
+                    <p class="text-sm text-brand-muted mt-3.5 leading-relaxed">
+                        深入南投雙龍及羅娜部落，整合行銷與物流資源累計認購 <strong class="text-brand-charcoal">7,000 箱部落蔬果</strong>，陪伴原鄉家庭穩定生計。
+                    </p>
+
+                    <div class="mission-detail-panel">
+                        <div class="mission-detail-inner">
+                            <div class="mt-4 pt-4 border-t border-brand-charcoal/10 space-y-3 text-sm text-brand-charcoal/85">
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 攜手台灣世界展望會，建立產銷與自立能力</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        協助部落小農穩定銷售高品質蔬果，不僅增加家庭收入、促進青年返鄉參與生產銷售，更陪伴原鄉媽媽逐步降低對外部援助的依賴，真正掌握自己的未來。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 行動 6 -->
+                <div data-group="family" class="mission-card bg-white rounded-3xl p-6 sm:p-7 shadow-warm border border-brand-charcoal/5 transition-all duration-300 hover:border-brand-coral/30">
+                    <div class="flex items-start justify-between gap-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-2xl bg-rose-50 text-brand-coral flex items-center justify-center shrink-0">
+                                <i data-lucide="heart-handshake" class="w-6 h-6"></i>
+                            </div>
+                            <div>
+                                <span class="text-xs font-bold text-brand-coral tracking-wider">行動六 • 急難救助與親身陪伴</span>
+                                <h3 class="font-serif text-lg sm:text-xl font-bold text-brand-charcoal mt-0.5">投入急難救助，持續陪伴家庭走過生命低谷</h3>
+                            </div>
+                        </div>
+                        <button onclick="toggleMissionCard(this)" aria-label="展開或收合細節" class="p-2 rounded-full bg-brand-cream hover:bg-brand-light text-brand-charcoal transition-colors shrink-0">
+                            <i data-lucide="chevron-down" class="w-5 h-5 transition-transform duration-300"></i>
+                        </button>
+                    </div>
+                    
+                    <p class="text-sm text-brand-muted mt-3.5 leading-relaxed">
+                        累計捐贈急難救助金 <strong class="text-brand-charcoal">885 萬元</strong>，並多次親自參與「1919愛走動—單車環台」募款與走訪急難家庭。
+                    </p>
+
+                    <div class="mission-detail-panel">
+                        <div class="mission-detail-inner">
+                            <div class="mt-4 pt-4 border-t border-brand-charcoal/10 space-y-3 text-sm text-brand-charcoal/85">
+                                <div class="p-4 rounded-2xl bg-brand-cream space-y-1.5">
+                                    <p class="font-bold text-brand-charcoal">• 2023–2025 單車環台募款與臺北至花蓮陪騎行動</p>
+                                    <p class="text-xs text-brand-muted leading-relaxed">
+                                        2023年親自完成兩週單車環台募款 <strong class="text-brand-charcoal">300 萬元</strong>；2024年持續號召募集 <strong class="text-brand-charcoal">100 萬元</strong>；2025年親自參與臺北至花蓮路段陪騎、走訪急難家庭，號召募集 <strong class="text-brand-charcoal">250 萬元</strong>並捐贈 <strong class="text-brand-charcoal">100 箱乾拌麵</strong>。
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 6. 紀實影音播放專區 ==================== -->
+    <section id="documentary" class="py-20 sm:py-28 bg-brand-charcoal text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-red/15 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-brand-gold/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="reveal-up flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+                <div>
+                    <span class="text-[#F5B06B] font-bold text-sm tracking-widest uppercase block mb-2">DOCUMENTARY SHOWCASE</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white">影像紀錄：把愛化為日常行動</h2>
+                </div>
+                <p class="text-white/75 text-sm sm:text-base max-w-md">
+                    透過真實故事改編的孝親動畫、病房陪伴紀實與第一線行動影像，感受跨越世代與地域的家庭溫度。
+                </p>
+            </div>
+
+            <div class="reveal-up relative rounded-3xl overflow-hidden shadow-2xl border border-white/15 bg-black/40 group">
+                <div class="aspect-video max-h-[550px] w-full relative overflow-hidden">
+                    <div id="featured-video-cover-layer" class="absolute inset-0">
+                        <img 
+                            id="featured-video-cover"
+                            src="https://img.youtube.com/vi/PHvpI5Bpka0/maxresdefault.jpg" 
+                            onerror="this.src='https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=1600&q=80'"
+                            alt="紀實影音封面" 
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/92 via-black/45 to-black/15"></div>
+
+                        <button 
+                            onclick="playFeaturedVideo()" 
+                            aria-label="播放紀錄片"
+                            class="play-ring absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-brand-red hover:bg-brand-coral text-white flex items-center justify-center shadow-2xl transition-transform hover:scale-110 focus:outline-none"
+                        >
+                            <i data-lucide="play" class="w-9 h-9 sm:w-10 sm:h-10 fill-current ml-1"></i>
+                        </button>
+
+                        <div class="absolute bottom-0 left-0 right-0 p-6 sm:p-10 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+                            <div class="max-w-2xl">
+                                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/90 text-white text-xs font-medium mb-3">
+                                    <i data-lucide="film" class="w-3.5 h-3.5"></i>
+                                    <span id="featured-video-tag">孝親繪本動畫與公益獻聲</span>
+                                    <span>•</span>
+                                    <span id="featured-video-duration">YouTube 正式影片</span>
+                                </div>
+                                <h3 id="featured-video-title" class="font-serif text-2xl sm:text-3xl font-bold text-white leading-snug">
+                                    《阿嬤說我最乖》孝親繪本動畫與藝人公益獻聲計畫
+                                </h3>
+                                <p id="featured-video-desc" class="text-white/85 text-sm sm:text-base mt-2 line-clamp-2">
+                                    改編自2017年全國世代家庭孝親表揚嘉義東石李張金鳳阿嬤與孫女翁鈺婷「傾蚵仔車」真實故事，攜手格林文化郝廣才製作繪本與動畫，讓祖孫「交換愛」走進更多家庭。
+                                </p>
+                            </div>
+
+                            <button onclick="openVideoModal(currentVideoIndex)" class="self-start sm:self-end shrink-0 px-5 py-2.5 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/25 text-white text-sm font-medium transition-colors flex items-center gap-2">
+                                <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                                <span>開啟燈箱播放</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div id="featured-youtube-wrapper" class="hidden absolute inset-0 bg-black z-20">
+                        <iframe 
+                            id="featured-youtube-iframe"
+                            class="w-full h-full"
+                            src="" 
+                            title="YouTube video player" 
+                            frameborder="0" 
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                            referrerpolicy="strict-origin-when-cross-origin" 
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <p class="text-xs uppercase tracking-widest text-white/55 mb-4 font-medium">切換紀實影音片單 (4 部專案紀錄)</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="video-playlist-grid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 7. 溫暖瞬間照片藝廊 ==================== -->
+    <section id="gallery" class="py-20 sm:py-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal-up flex flex-col lg:flex-row lg:items-end justify-between mb-12 gap-6">
+                <div>
+                    <span class="text-brand-red font-bold text-sm tracking-widest uppercase block mb-2">MOMENTS OF WARMTH</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal">溫暖瞬間：瓦城基金會第一線紀錄</h2>
+                    <p class="text-brand-muted mt-3">點擊任一張照片，開啟燈箱閱讀背後的真實故事與行動紀錄。</p>
+                </div>
+
+                <div class="flex flex-wrap gap-2" role="group" aria-label="照片分類篩選">
+                    <button onclick="filterGallery('all', this)" class="gallery-filter-btn active px-5 py-2.5 rounded-full text-sm font-medium bg-brand-red text-white shadow-warm transition-all">
+                        全部瞬間
+                    </button>
+                    <button onclick="filterGallery('filial', this)" class="gallery-filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-charcoal hover:bg-brand-sand border border-brand-charcoal/10 transition-all">
+                        孝親與跨世代
+                    </button>
+                    <button onclick="filterGallery('children', this)" class="gallery-filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-charcoal hover:bg-brand-sand border border-brand-charcoal/10 transition-all">
+                        兒童健康與教育
+                    </button>
+                    <button onclick="filterGallery('care', this)" class="gallery-filter-btn px-5 py-2.5 rounded-full text-sm font-medium bg-white text-brand-charcoal hover:bg-brand-sand border border-brand-charcoal/10 transition-all">
+                        高齡、部落與急難關懷
+                    </button>
+                </div>
+            </div>
+
+            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 auto-rows-[250px] relative"></div>
+        </div>
+    </section>
+
+    <!-- ==================== 8. 基金會資訊與年度公益執行成果 ==================== -->
+    <section id="transparency" class="py-20 bg-brand-sand/85 border-t border-brand-charcoal/5">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal-up text-center mb-12">
+                <span class="text-brand-red font-bold text-sm tracking-widest uppercase block mb-2">FOUNDATION INFORMATION</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-brand-charcoal">基金會資訊與年度公益執行成果</h2>
+                <p class="text-brand-muted mt-3">秉持公開透明原則，提供基金會組織資訊與 2016 年成立以來各年度公益執行成果下載。</p>
+            </div>
+
+            <div class="reveal-up space-y-4" id="transparency-accordion">
+                <!-- 項目 1：基金會成立緣起與宗旨 -->
+                <div class="accordion-item active bg-white rounded-2xl border border-brand-charcoal/10 shadow-sm overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-brand-cream/50 transition-colors">
+                        <div class="flex items-center gap-3">
+                            <span class="px-3 py-1 rounded-full bg-brand-red text-white text-xs font-bold">成立宗旨</span>
+                            <span class="font-serif font-bold text-lg text-brand-charcoal">財團法人瓦城泰統慈善基金會基本資訊（2016年成立）</span>
+                        </div>
+                        <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-brand-muted transition-transform duration-300 shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-inner">
+                            <div class="px-6 pb-6 pt-3 border-t border-brand-charcoal/5 space-y-3 text-sm text-brand-charcoal/85 leading-relaxed">
+                                <p>
+                                    瓦城基金會成立於2016年，以「守護家庭、連結世代」為核心使命，推廣孝親文化，促進不同世代的理解與陪伴，讓愛成為日常行動。我們持續關懷兒童、長者及弱勢家庭，攜手社會各界，回應家庭需要，讓更多人獲得支持，讓溫暖與希望延續。
+                                </p>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 text-xs text-brand-muted">
+                                    <div class="p-3.5 rounded-xl bg-brand-cream border border-brand-charcoal/5">
+                                        <span class="block font-bold text-brand-charcoal mb-1">成立年份與核心使命</span>
+                                        <span>2016 年成立 • 守護家庭、連結世代</span>
+                                    </div>
+                                    <div class="p-3.5 rounded-xl bg-brand-cream border border-brand-charcoal/5">
+                                        <span class="block font-bold text-brand-charcoal mb-1">公益合作夥伴網絡</span>
+                                        <span>弘道老人福利基金會、紅鼻子關懷小丑協會、基督教救助協會(1919)、台灣世界展望會、臺北榮民總醫院等</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 項目 2：年度公益執行成果（直接展開各年度下載卡片，無下拉選單） -->
+                <div class="accordion-item active bg-white rounded-2xl border border-brand-charcoal/10 shadow-sm overflow-hidden">
+                    <button onclick="toggleAccordion(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 hover:bg-brand-cream/50 transition-colors">
+                        <div class="flex items-center gap-3">
+                            <span class="px-3 py-1 rounded-full bg-brand-sand text-brand-charcoal text-xs font-bold">年度報告</span>
+                            <span class="font-serif font-bold text-lg text-brand-charcoal">年度公益執行成果（2016–2025）</span>
+                        </div>
+                        <i data-lucide="chevron-down" class="accordion-chevron w-5 h-5 text-brand-muted transition-transform duration-300 shrink-0"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="accordion-inner">
+                            <div class="px-6 pb-6 pt-4 border-t border-brand-charcoal/5 space-y-4">
+                                <p class="text-sm text-brand-muted">收錄自 2016 年成立至今的各年度公益執行成果報告書，點擊任一年度即可直接開啟或下載 PDF 檔案：</p>
+                                
+                                <!-- 直接展開的歷年報告書清單 -->
+                                <div id="annual-reports-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 (Footer) -->
+    <footer id="footer" class="bg-[#231F1D] text-white/80 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                <div class="lg:col-span-5 space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-xl overflow-hidden shrink-0 bg-[#C8161D] flex items-center justify-center p-1.5">
+                            <svg viewBox="0 0 100 100" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="瓦城基金會 Logo">
+                                <path d="M50 10 L14 42 C11 45 13 49 17 49 L23 49 L23 82 C23 86 26 89 30 89 L70 89 C74 89 77 86 77 82 L77 49 L83 49 C87 49 89 45 86 42 Z" fill="#FAF7F2"/>
+                                <path d="M50 76 C50 76 31 62 31 48.5 C31 42 36 37.5 41.5 37.5 C45.2 37.5 48.3 39.6 50 42.5 C51.7 39.6 54.8 37.5 58.5 37.5 C64 37.5 69 42 69 48.5 C69 62 50 76 50 76 Z" fill="#C8161D"/>
+                                <path d="M84 85 C84 85 78 80.5 78 76.5 C78 74.3 79.7 72.8 81.5 72.8 C82.7 72.8 83.6 73.5 84 74.4 C84.4 73.5 85.3 72.8 86.5 72.8 C88.3 72.8 90 74.3 90 76.5 C90 80.5 84 85 84 85 Z" fill="#FAF7F2"/>
+                                <path d="M92 71 C92 71 88 68 88 65.2 C88 63.7 89.2 62.6 90.4 62.6 C91.2 62.6 91.8 63.1 92 63.7 C92.2 63.1 92.8 62.6 93.6 62.6 C94.8 62.6 96 63.7 96 65.2 C96 68 92 71 92 71 Z" fill="#FAF7F2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="block font-serif text-lg font-bold text-white">財團法人瓦城泰統慈善基金會</span>
+                            <span class="block text-xs text-white/50">TTFB Charity Foundation</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-white/70 leading-relaxed max-w-md">
+                        瓦城基金會成立於2016年，以「守護家庭、連結世代」為核心使命，推廣孝親文化，促進不同世代的理解與陪伴，讓愛成為日常行動。
+                    </p>
+                </div>
+
+                <div class="lg:col-span-3 space-y-3">
+                    <h4 class="font-serif font-bold text-white text-base mb-4">網站導覽</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#mission-values" class="hover:text-[#F5B06B] transition-colors">核心使命與執行長的話</a></li>
+                        <li><a href="#impact-data" class="hover:text-[#F5B06B] transition-colors">十年行動量化數據</a></li>
+                        <li><a href="#six-actions" class="hover:text-[#F5B06B] transition-colors">六大具體公益行動</a></li>
+                        <li><a href="#documentary" class="hover:text-[#F5B06B] transition-colors">紀實影音專區</a></li>
+                        <li><a href="#gallery" class="hover:text-[#F5B06B] transition-colors">溫暖瞬間照片牆</a></li>
+                    </ul>
+                </div>
+
+                <div class="lg:col-span-4 space-y-4 text-sm">
+                    <h4 class="font-serif font-bold text-white text-base mb-4">聯絡基金會</h4>
+                    <p class="flex items-center gap-2.5 text-white/75">
+                        <i data-lucide="mail" class="w-4 h-4 text-brand-gold shrink-0"></i>
+                        <a href="mailto:ttfb.foundation@gmail.com" class="hover:text-[#F5B06B] transition-colors">ttfb.foundation@gmail.com</a>
+                    </p>
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="https://www.instagram.com/ttfb_foundation" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-red text-white flex items-center justify-center transition-all hover:scale-105">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://www.facebook.com/w55.kelly" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-red text-white flex items-center justify-center transition-all hover:scale-105">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                        </a>
+                        <a href="http://www.youtube.com/@ttfbfoundation" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-10 h-10 rounded-full bg-white/10 hover:bg-brand-red text-white flex items-center justify-center transition-all hover:scale-105">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+                                <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path>
+                                <path d="m10 15 5-3-5-3z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-white/45">
+                <p>© 2026 財團法人瓦城泰統慈善基金會 TTFB Charity Foundation. All Rights Reserved.</p>
+                <p>守護家庭、連結世代 — 讓愛成為日常行動</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== 互動燈箱 1：全螢幕紀實影音播放燈箱 ==================== -->
+    <div id="video-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/90 backdrop-blur-md p-4 sm:p-6">
+        <div class="relative w-full max-w-5xl bg-[#1A1715] rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
+            <div class="flex items-center justify-between px-6 py-4 bg-black/40 border-b border-white/10">
+                <div class="flex items-center gap-3 min-w-0">
+                    <span class="w-2.5 h-2.5 rounded-full bg-brand-red animate-pulse shrink-0"></span>
+                    <h3 id="modal-video-title" class="font-serif font-bold text-white text-base sm:text-lg truncate">紀錄片播放中</h3>
+                </div>
+                <button onclick="closeVideoModal()" aria-label="關閉影片視窗" class="p-2 rounded-full bg-white/10 hover:bg-brand-red text-white transition-colors shrink-0">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div id="modal-youtube-container" class="hidden relative aspect-video bg-black">
+                <iframe 
+                    id="modal-youtube-iframe"
+                    class="w-full h-full"
+                    src="" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                    referrerpolicy="strict-origin-when-cross-origin" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div id="sim-player-container" class="relative aspect-video bg-black overflow-hidden sim-video-playing">
+                <img id="modal-video-bg" src="" alt="影片畫面" class="w-full h-full object-cover opacity-75 scale-105 animate-float-slow">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/25 to-black/40"></div>
+
+                <div class="absolute top-4 left-4 sm:top-6 sm:left-6">
+                    <span id="modal-video-metric" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-red/90 backdrop-blur-sm text-white text-xs font-bold shadow-lg">
+                        關鍵成果
+                    </span>
+                </div>
+
+                <div class="absolute bottom-16 left-0 right-0 px-6 text-center">
+                    <span id="modal-video-subtitle" class="inline-block px-5 py-2.5 rounded-xl bg-black/80 backdrop-blur-sm text-white text-sm sm:text-lg font-medium border border-white/10 shadow-lg">
+                        字幕載入中
+                    </span>
+                </div>
+
+                <div class="absolute bottom-0 left-0 right-0 p-4 sm:px-6 bg-gradient-to-t from-black to-transparent">
+                    <div class="w-full h-1.5 bg-white/25 rounded-full overflow-hidden mb-3 cursor-pointer">
+                        <div class="sim-progress-bar h-full bg-brand-red rounded-full"></div>
+                    </div>
+                    <div class="flex items-center justify-between text-white text-xs sm:text-sm">
+                        <div class="flex items-center gap-4">
+                            <button id="sim-play-toggle" onclick="toggleSimPlay()" class="hover:text-[#F5B06B] flex items-center gap-1.5 font-medium">
+                                <i data-lucide="pause" class="w-4 h-4"></i>
+                                <span>播放中</span>
+                            </button>
+                            <span id="modal-video-time" class="text-white/70 font-mono">00:24 / 04:15</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-white/70">
+                            <span class="px-2 py-0.5 rounded bg-white/15 text-[11px]">HD 1080P</span>
+                            <span>繁體中文字幕</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="p-6 bg-[#1F1B18] text-white/85 text-sm leading-relaxed space-y-2">
+                <p id="modal-video-story"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 互動燈箱 2：溫暖瞬間故事燈箱 ==================== -->
+    <div id="photo-modal" class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/85 backdrop-blur-md p-4 sm:p-6">
+        <div class="relative w-full max-w-4xl bg-white rounded-3xl overflow-hidden shadow-2xl grid grid-cols-1 md:grid-cols-12">
+            <button onclick="closePhotoModal()" aria-label="關閉照片故事" class="absolute top-4 right-4 z-20 w-10 h-10 rounded-full bg-black/55 hover:bg-brand-red text-white flex items-center justify-center transition-colors">
+                <i data-lucide="x" class="w-5 h-5"></i>
+            </button>
+
+            <div class="md:col-span-7 relative bg-brand-charcoal min-h-[280px] sm:min-h-[430px] flex items-center justify-center">
+                <img id="modal-photo-img" src="" alt="活動紀實照片" class="w-full h-full object-cover">
+                
+                <button onclick="navigatePhoto(-1)" aria-label="上一張照片" class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-brand-charcoal flex items-center justify-center shadow-lg transition-transform hover:scale-105">
+                    <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button onclick="navigatePhoto(1)" aria-label="下一張照片" class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/85 hover:bg-white text-brand-charcoal flex items-center justify-center shadow-lg transition-transform hover:scale-105">
+                    <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <div class="md:col-span-5 p-6 sm:p-8 flex flex-col justify-between bg-brand-cream">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-2">
+                        <span id="modal-photo-category" class="px-3 py-1 rounded-full bg-brand-light text-brand-red text-xs font-bold">分類</span>
+                        <span id="modal-photo-index" class="text-xs text-brand-muted font-mono">1 / 8</span>
+                    </div>
+
+                    <h3 id="modal-photo-title" class="font-serif text-xl sm:text-2xl font-bold text-brand-charcoal leading-snug"></h3>
+
+                    <div class="flex flex-wrap gap-3 text-xs text-brand-muted pt-1">
+                        <span class="flex items-center gap-1">
+                            <i data-lucide="calendar" class="w-3.5 h-3.5 text-brand-red"></i>
+                            <span id="modal-photo-date"></span>
+                        </span>
+                        <span class="flex items-center gap-1">
+                            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-red"></i>
+                            <span id="modal-photo-location"></span>
+                        </span>
+                    </div>
+
+                    <hr class="border-brand-charcoal/10">
+
+                    <p id="modal-photo-story" class="text-sm text-brand-charcoal/85 leading-relaxed"></p>
+                </div>
+
+                <div class="pt-6 mt-6 border-t border-brand-charcoal/10 flex items-center justify-between">
+                    <span class="text-xs text-brand-muted">瓦城泰統慈善基金會</span>
+                    <div class="flex gap-2">
+                        <button onclick="navigatePhoto(-1)" class="px-3 py-1.5 rounded-lg border border-brand-charcoal/15 text-xs font-medium hover:bg-white transition-colors">上一張</button>
+                        <button onclick="navigatePhoto(1)" class="px-3 py-1.5 rounded-lg bg-brand-red text-white text-xs font-medium hover:bg-brand-coral transition-colors">下一張</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== 友善提示 Toast ==================== -->
+    <div id="toast-notification" class="fixed bottom-6 right-6 z-[70] translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-brand-charcoal text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-white/10 flex items-center gap-3">
+            <div class="w-8 h-8 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
+                <i data-lucide="check-circle" class="w-4 h-4"></i>
+            </div>
+            <div>
+                <p id="toast-title" class="text-sm font-bold">基金會資訊與年度報告</p>
+                <p id="toast-desc" class="text-xs text-white/70 mt-0.5"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== JavaScript 互動邏輯 ==================== -->
+    <script>
+        lucide.createIcons();
+
+        // -------------------- 1. 手機版選單與進場動畫 --------------------
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
+
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, { threshold: 0.12 });
+
+        document.querySelectorAll('.reveal-up').forEach(el => revealObserver.observe(el));
+
+        // -------------------- 2. 數字跳動引擎 --------------------
+        function animateCounter(element, target, duration = 1600) {
+            const startTime = performance.now();
+            const startValue = 0;
+
+            function update(currentTime) {
+                const elapsed = currentTime - startTime;
+                const progress = Math.min(elapsed / duration, 1);
+                const easeProgress = 1 - Math.pow(1 - progress, 4);
+                const currentVal = Math.floor(startValue + (target - startValue) * easeProgress);
+                element.textContent = currentVal.toLocaleString('zh-TW');
+
+                if (progress < 1) {
+                    requestAnimationFrame(update);
+                } else {
+                    element.textContent = target.toLocaleString('zh-TW');
+                }
+            }
+            requestAnimationFrame(update);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            setTimeout(() => {
+                document.querySelectorAll('.hero-counter').forEach(el => {
+                    const target = parseInt(el.getAttribute('data-target'), 10);
+                    animateCounter(el, target, 1400);
+                });
+            }, 300);
+        });
+
+        function triggerAllCounters() {
+            document.querySelectorAll('.counter-value').forEach((el, idx) => {
+                const target = parseInt(el.getAttribute('data-target'), 10);
+                setTimeout(() => {
+                    animateCounter(el, target, 1500);
+                }, idx * 90);
+            });
+        }
+
+        function replayImpactCounters(btn) {
+            const icon = btn.querySelector('svg');
+            if (icon) {
+                icon.style.transition = 'transform 0.5s ease';
+                icon.style.transform = 'rotate(-360deg)';
+                setTimeout(() => { icon.style.transform = 'rotate(0deg)'; }, 500);
+            }
+            triggerAllCounters();
+        }
+
+        function bounceSingleCounter(cardEl) {
+            const numEl = cardEl.querySelector('.counter-value');
+            if (!numEl || numEl.dataset.bouncing === 'true') return;
+            numEl.dataset.bouncing = 'true';
+            numEl.classList.remove('number-pop');
+            void numEl.offsetWidth;
+            numEl.classList.add('number-pop');
+            const target = parseInt(numEl.getAttribute('data-target'), 10);
+            animateCounter(numEl, target, 750);
+            setTimeout(() => {
+                numEl.dataset.bouncing = 'false';
+            }, 850);
+        }
+
+        let hasAnimatedImpact = false;
+        const impactSection = document.getElementById('impact-data');
+        const impactObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !hasAnimatedImpact) {
+                    hasAnimatedImpact = true;
+                    triggerAllCounters();
+                }
+            });
+        }, { threshold: 0.2 });
+        impactObserver.observe(impactSection);
+
+        // -------------------- 3. 六大公益行動版圖分佈圖表 --------------------
+        function initPillarsChart() {
+            const ctx = document.getElementById('pillarsChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: [
+                        '紅鼻子醫生病房陪伴（2016－至今）',
+                        '跨世代關懷行動（2016－至今）',
+                        '急難家庭救助（2018－至今）',
+                        '彰化憶耆道老失智照護據點（2020－至今）',
+                        '1919陪讀班鱸魚營養補給（2020－至今）',
+                        '世界展望會部落媽媽培力計畫（2023－至今）',
+                        '世界展望會籃海計畫（2025－至今）'
+                    ],
+                    datasets: [{
+                        label: '持續推動年數（年）',
+                        data: [10, 10, 8, 6, 6, 3, 1],
+                        backgroundColor: [
+                            '#C83E3B',
+                            '#D98A3C',
+                            '#DF5D5A',
+                            '#B56576',
+                            '#E07A5F',
+                            '#588157',
+                            '#3D5A80'
+                        ],
+                        borderRadius: 8,
+                        barThickness: 20
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            backgroundColor: '#2B2623',
+                            titleFont: { family: 'Noto Sans TC', size: 12 },
+                            bodyFont: { family: 'Noto Sans TC', size: 13 },
+                            padding: 12,
+                            cornerRadius: 10,
+                            callbacks: {
+                                label: function(context) {
+                                    const details = [
+                                        ' 持續 10 年（2016–至今）：累計服務約 25,670 人次',
+                                        ' 持續 10 年（2016–至今）：表揚 800 戶孝親家庭、繪本動畫與 K-pop 大賽',
+                                        ' 持續 8 年（2018–至今）：累計捐贈急難救助金 885 萬元、單車環台募款',
+                                        ' 持續 6 年（2020–至今）：15 項延緩失智課程陪伴 16 位長者與家庭照顧者',
+                                        ' 持續 6 年（2020–至今）：連續捐贈 16,570 條新鮮鱸魚（總重 9.2 公噸）',
+                                        ' 持續 3 年（2023–至今）：累計協助認購銷售 7,000 箱部落蔬果',
+                                        ' 持續 1 年（2025–至今）：以一隊一認養全額支持臺東關山獵人隊'
+                                    ];
+                                    return details[context.dataIndex] || '';
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            max: 11,
+                            grid: { color: 'rgba(43, 38, 35, 0.06)' },
+                            ticks: {
+                                font: { family: 'Noto Sans TC' },
+                                callback: function(val) { return val + ' 年'; }
+                            }
+                        },
+                        y: {
+                            grid: { display: false },
+                            ticks: {
+                                font: { family: 'Noto Sans TC', size: 12, weight: '500' },
+                                color: '#2B2623'
+                            }
+                        }
+                    }
+                }
+            });
+        }
+        initPillarsChart();
+
+        // -------------------- 4. 六大具體公益行動篩選與展開 --------------------
+        function toggleMissionCard(btn) {
+            const card = btn.closest('.mission-card');
+            card.classList.toggle('expanded');
+            const icon = btn.querySelector('svg');
+            if (icon) {
+                icon.style.transform = card.classList.contains('expanded') ? 'rotate(180deg)' : 'rotate(0deg)';
+            }
+        }
+
+        let allActionsExpanded = false;
+        function toggleAllMissionCards() {
+            allActionsExpanded = !allActionsExpanded;
+            const cards = document.querySelectorAll('.mission-card');
+            cards.forEach(card => {
+                if (allActionsExpanded) {
+                    card.classList.add('expanded');
+                } else {
+                    card.classList.remove('expanded');
+                }
+                const icon = card.querySelector('button svg');
+                if (icon) {
+                    icon.style.transform = allActionsExpanded ? 'rotate(180deg)' : 'rotate(0deg)';
+                }
+            });
+            const btn = document.getElementById('toggle-all-actions-btn');
+            btn.innerHTML = allActionsExpanded 
+                ? `<i data-lucide="chevrons-up" class="w-4 h-4"></i><span>全部收合細節</span>`
+                : `<i data-lucide="chevrons-down" class="w-4 h-4"></i><span>全部展開細節</span>`;
+            lucide.createIcons();
+        }
+
+        function filterActions(group, btnEl) {
+            document.querySelectorAll('.action-filter-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-red', 'text-white', 'shadow-sm');
+                btn.classList.add('bg-brand-cream', 'text-brand-charcoal');
+            });
+            btnEl.classList.add('bg-brand-red', 'text-white', 'shadow-sm');
+            btnEl.classList.remove('bg-brand-cream', 'text-brand-charcoal');
+
+            document.querySelectorAll('.mission-card').forEach(card => {
+                const cardGroup = card.getAttribute('data-group');
+                if (group === 'all' || cardGroup === group) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // -------------------- 5. 紀實影音片單與燈箱 --------------------
+        const videosData = [
+            {
+                tag: '孝親繪本動畫與公益獻聲',
+                duration: 'YouTube 正式影片',
+                youtubeId: 'PHvpI5Bpka0',
+                youtubeEmbedUrl: 'https://www.youtube.com/embed/PHvpI5Bpka0?si=PyzgbzG0pfBIFPZ4',
+                title: '《阿嬤說我最乖》孝親繪本動畫與藝人公益獻聲計畫',
+                desc: '改編自2017年全國世代家庭孝親表揚嘉義東石李張金鳳阿嬤與孫女翁鈺婷「傾蚵仔車」真實故事，2022年攜手格林文化創辦人郝廣才推出首本孝親繪本與動畫，邀請藝人公益獻聲，讓祖孫「交換愛」走進更多家庭。',
+                metric: '連續 8 年表揚 800 戶孝親家庭 • 繪本與動畫公益推廣',
+                cover: 'https://img.youtube.com/vi/PHvpI5Bpka0/maxresdefault.jpg',
+                subtitle: '「真正的孝順，不只是說愛，而是願意看見家人的辛苦，並用自己能做到的方式回應那份愛。」'
+            },
+            {
+                tag: '兒童醫療場域陪伴',
+                duration: 'YouTube 正式影片',
+                youtubeId: 'vTcrw1-yWxg',
+                youtubeEmbedUrl: 'https://www.youtube.com/embed/vTcrw1-yWxg?si=gvuFhpmCh061U3eO',
+                title: '紅鼻子醫生病房陪伴紀實 — 讓臺北榮總兒童病房充滿笑聲與溫暖',
+                desc: '自2016年起長期支持紅鼻子醫生進入臺北榮民總醫院兒童癌症及重症病房，透過專業表演與互動陪伴病童、家屬及第一線醫護人員，2016至2025年累計服務約25,670人次。',
+                metric: '2016–2025 累計服務約 25,670 人次（2025年約 3,000 人次）',
+                cover: 'https://img.youtube.com/vi/vTcrw1-yWxg/maxresdefault.jpg',
+                subtitle: '「使醫療場域不只存在病痛，也能有被理解、被陪伴的片刻。」'
+            },
+            {
+                tag: '2026 跨世代家庭行動',
+                duration: 'YouTube 正式影片',
+                youtubeId: 'KA_RJ7Gybbw',
+                youtubeEmbedUrl: 'https://www.youtube.com/embed/KA_RJ7Gybbw?si=a2liBg6xoNPvw3Sj',
+                title: '舞動一家人 K-pop 創意舞蹈大賽 — 92歲奶奶與跨世代家庭的共同語言',
+                desc: '2026年發起首屆「舞動一家人 K-pop 創意舞蹈大賽」，鼓勵祖孫、親子跨越年齡一起選曲、練習、登臺。首屆共65組家庭報名（含92歲奶奶參賽），30組晉級決賽。',
+                metric: '首屆 65 組家庭報名（含 92 歲奶奶）• 30 組晉級決賽',
+                cover: 'https://img.youtube.com/vi/KA_RJ7Gybbw/maxresdefault.jpg',
+                subtitle: '「跳得好不好不重要，重要的是全家人跨越年齡一起登臺、建立默契！」'
+            },
+            {
+                tag: '第一線陪伴',
+                duration: 'YouTube 正式影片',
+                youtubeId: '4vvi2QwUZp8',
+                youtubeEmbedUrl: 'https://www.youtube.com/embed/4vvi2QwUZp8?si=oMJzrhCombWis56w',
+                title: '1919愛走動單車環台— 親力親為走進第一線',
+                desc: '吳丹鳳執行長親自參與1919愛走動單車環台（2023年完成環島募款300萬、2025年臺北至花蓮陪騎募款250萬並捐贈100箱乾拌麵）',
+                metric: '急難救助金累計 885 萬元',
+                cover: 'https://img.youtube.com/vi/4vvi2QwUZp8/maxresdefault.jpg',
+                subtitle: '「在一個人最脆弱、最無助的時候，讓他知道：自己並不是孤單一人。」'
+            }
+        ];
+
+        let currentVideoIndex = 0;
+
+        function renderVideoPlaylist() {
+            const grid = document.getElementById('video-playlist-grid');
+            grid.innerHTML = videosData.map((video, idx) => {
+                const isActive = idx === currentVideoIndex;
+                return `
+                    <div onclick="selectVideo(${idx})" class="cursor-pointer group rounded-2xl p-3.5 transition-all flex flex-col justify-between gap-3 border ${isActive ? 'bg-white/15 border-[#F5B06B] shadow-lg' : 'bg-white/5 border-white/10 hover:bg-white/10'}">
+                        <div class="relative w-full h-32 rounded-xl overflow-hidden">
+                            <img src="${video.cover}" onerror="this.src='https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80'" alt="${video.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                            <div class="absolute inset-0 bg-black/35 flex items-center justify-center">
+                                <div class="w-9 h-9 rounded-full ${isActive ? 'bg-brand-red text-white' : 'bg-white/85 text-brand-charcoal'} flex items-center justify-center shadow">
+                                    <i data-lucide="play" class="w-4 h-4 fill-current ml-0.5"></i>
+                                </div>
+                            </div>
+                            <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/75 text-[11px] font-mono text-white">${video.duration}</span>
+                        </div>
+                        <div>
+                            <span class="text-[11px] text-[#F5B06B] font-medium block">${video.tag}</span>
+                            <h4 class="font-serif font-bold text-sm text-white mt-1 line-clamp-2 group-hover:text-[#F5B06B] transition-colors">${video.title}</h4>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+            lucide.createIcons();
+        }
+
+        function resetFeaturedPlayer() {
+            const ytWrapper = document.getElementById('featured-youtube-wrapper');
+            const ytIframe = document.getElementById('featured-youtube-iframe');
+            const coverLayer = document.getElementById('featured-video-cover-layer');
+            ytIframe.src = '';
+            ytWrapper.classList.add('hidden');
+            coverLayer.classList.remove('hidden');
+        }
+
+        function playFeaturedVideo() {
+            const v = videosData[currentVideoIndex];
+            if (v.youtubeId) {
+                const ytWrapper = document.getElementById('featured-youtube-wrapper');
+                const ytIframe = document.getElementById('featured-youtube-iframe');
+                const coverLayer = document.getElementById('featured-video-cover-layer');
+                ytIframe.src = `${v.youtubeEmbedUrl}&autoplay=1`;
+                coverLayer.classList.add('hidden');
+                ytWrapper.classList.remove('hidden');
+            } else {
+                openVideoModal(currentVideoIndex);
+            }
+        }
+
+        function selectVideo(index) {
+            currentVideoIndex = index;
+            resetFeaturedPlayer();
+            const v = videosData[index];
+            document.getElementById('featured-video-cover').src = v.cover;
+            document.getElementById('featured-video-tag').textContent = v.tag;
+            document.getElementById('featured-video-duration').textContent = v.duration;
+            document.getElementById('featured-video-title').textContent = v.title;
+            document.getElementById('featured-video-desc').textContent = v.desc;
+            renderVideoPlaylist();
+        }
+        renderVideoPlaylist();
+
+        function openVideoModal(index) {
+            resetFeaturedPlayer();
+            const v = videosData[index];
+            document.getElementById('modal-video-title').textContent = v.title;
+            document.getElementById('modal-video-story').textContent = v.desc;
+
+            const ytContainer = document.getElementById('modal-youtube-container');
+            const ytIframe = document.getElementById('modal-youtube-iframe');
+            const simContainer = document.getElementById('sim-player-container');
+
+            if (v.youtubeId) {
+                simContainer.classList.add('hidden');
+                ytContainer.classList.remove('hidden');
+                ytIframe.src = `${v.youtubeEmbedUrl}&autoplay=1`;
+            } else {
+                ytIframe.src = '';
+                ytContainer.classList.add('hidden');
+                simContainer.classList.remove('hidden');
+                document.getElementById('modal-video-bg').src = v.cover;
+                document.getElementById('modal-video-metric').textContent = v.metric;
+                document.getElementById('modal-video-subtitle').textContent = v.subtitle;
+                document.getElementById('modal-video-time').textContent = `00:24 / ${v.duration}`;
+            }
+
+            const modal = document.getElementById('video-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeVideoModal() {
+            const ytIframe = document.getElementById('modal-youtube-iframe');
+            ytIframe.src = '';
+            const modal = document.getElementById('video-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        let isSimPlaying = true;
+        function toggleSimPlay() {
+            isSimPlaying = !isSimPlaying;
+            const container = document.getElementById('sim-player-container');
+            const toggleBtn = document.getElementById('sim-play-toggle');
+            if (isSimPlaying) {
+                container.classList.add('sim-video-playing');
+                toggleBtn.innerHTML = `<i data-lucide="pause" class="w-4 h-4"></i><span>播放中</span>`;
+            } else {
+                container.classList.remove('sim-video-playing');
+                toggleBtn.innerHTML = `<i data-lucide="play" class="w-4 h-4"></i><span>已暫停</span>`;
+            }
+            lucide.createIcons();
+        }
+
+        // -------------------- 6. 溫暖瞬間照片藝廊 --------------------
+        const galleryData = [
+            {
+                id: 0,
+                category: 'filial',
+                categoryLabel: '孝親與跨世代',
+                title: '全國世代家庭孝親表揚與《阿嬤說我最乖》繪本推廣',
+                spanClass: 'lg:col-span-2 lg:row-span-2',
+                img: 'https://cdn.phototourl.com/anon/2026-12-15-233fa561-8822-4d6b-b7cb-b4464164eeb8.jpg',
+                story: '2016年至2023年攜手弘道老人福利基金會連續八年表揚800戶孝親家庭。2022年更將嘉義東石剖蚵阿嬤李張金鳳與孫女翁鈺婷「傾蚵仔車」的真實故事，與格林文化創辦人郝廣才合作改編為首本孝親繪本《阿嬤說我最乖》及動畫，並邀請藝人公益獻聲，讓祖孫「交換愛」走進更多家庭與孩子心中。'
+            },
+            {
+                id: 1,
+                category: 'filial',
+                categoryLabel: '孝親與跨世代',
+                title: '舞動一家人 K-pop 創意舞蹈大賽',
+                spanClass: 'lg:col-span-1 lg:row-span-1',
+                img: 'https://cdn.phototourl.com/anon/2026-12-11-275532a2-42fa-4627-ae90-72b4a6eeb6e2.webp',
+                story: '2026年發起首屆「舞動一家人 K-pop 創意舞蹈大賽」，鼓勵祖孫、親子及家人跨越年齡，一起選曲、一起練習、一起登臺。首屆共有65組家庭踴躍報名，其中包含92歲奶奶與家人共同參賽，共有30組家庭晉級決賽。'
+            },
+            {
+                id: 2,
+                category: 'children',
+                categoryLabel: '兒童健康與教育',
+                title: '臺北榮總「紅鼻子醫生」病房陪伴服務',
+                spanClass: 'lg:col-span-1 lg:row-span-1',
+                img: 'https://cdn.phototourl.com/anon/2026-12-11-205b4940-98e9-4a93-b9d8-80e06feb744e.jpg',
+                story: '自2016年起持續支持紅鼻子醫生進入臺北榮總兒童癌症及重症病房，透過表演、遊戲與互動舒緩治療焦慮，關懷病童、家屬及第一線醫護人員。2025年服務約3,000人次，2016至2025年累計服務約25,670人次。'
+            },
+            {
+                id: 3,
+                category: 'children',
+                categoryLabel: '兒童健康與教育',
+                title: '1919 陪讀班新鮮鱸魚營養補給計畫',
+                spanClass: 'lg:col-span-2 lg:row-span-1',
+                img: 'https://cdn.phototourl.com/anon/2026-12-11-892fc967-a38a-4bf0-b0d6-0bffaf83237c.jpg',
+                story: '將企業三十餘年對食材與餐飲的專業轉化為守護經濟弱勢兒少健康的具體行動。自2020年至2025年連續六年產地直送新鮮鱸魚至全臺1919陪讀班，累計捐贈16,570條、近2,000箱、總重達9.2公噸，為成長階段的孩子補充優質蛋白質。'
+            },
+            {
+                id: 4,
+                category: 'children',
+                categoryLabel: '兒童健康與教育',
+                title: '臺東關山獵人隊「籃海計畫」運動與共學教育',
+                spanClass: 'lg:col-span-1 lg:row-span-1',
+                img: 'https://cdn.phototourl.com/anon/2026-12-11-4acf4bd8-6c55-4957-a4dc-f344d402842b.jpg',
+                story: '自2025年起支持台灣世界展望會「籃海計畫」，以「一隊一認養」全額支持臺東關山獵人隊，透過籃球訓練、共學教育及畢業學員返隊擔任助教的傳承機制，陪伴偏鄉青少年建立自信、紀律與選擇未來的能力。'
+            },
+            {
+                id: 5,
+                category: 'care',
+                categoryLabel: '高齡、部落與急難關懷',
+                title: '彰化「憶耆道老服務據點」失智長者與照顧者支持',
+                spanClass: 'lg:col-span-1 lg:row-span-1',
+                img: 'https://instasize.com/api/image/e4a674c1164f43165d88b3e6735e8b49d44e1c6b213d03b70108212f1ddacea3.jpeg',
+                story: '持續五年以上支持彰化「憶耆道老服務據點」，透過15項延緩失智課程陪伴失智長者維持生活功能與人際互動，同時為長期承擔照顧壓力的家庭照顧者提供喘息與支持。'
+            },
+            {
+                id: 6,
+                category: 'care',
+                categoryLabel: '高齡、部落與急難關懷',
+                title: '南投雙龍及羅娜部落蔬果認購與生計培力',
+                spanClass: 'lg:col-span-1 lg:row-span-1',
+                img: 'https://instasize.com/api/image/5c407e90659b4245ccb626b2b429bb26eae47c08cbbcd0920b13647f1dc46d74.png',
+                story: '自2023年起深入南投雙龍及羅娜部落，在台灣世界展望會的在地連結下，整合農業技術、品牌行銷及物流資源，截至2026年累計協助認購7,000箱部落蔬果，支持原鄉媽媽逐步建立穩定生計與自立能力。'
+            },
+            {
+                id: 7,
+                category: 'care',
+                categoryLabel: '高齡、部落與急難關懷',
+                title: '1919 愛走動單車環台及急難家庭關懷',
+                spanClass: 'lg:col-span-1 lg:row-span-1',
+                img: 'https://instasize.com/api/image/6455c3e9179826c0d5491c6806b91e02d2215d3d76b25734abe7c58852421000.png',
+                story: '2018至2025年累計捐贈急難救助金885萬元；吳丹鳳執行長於2023年親自完成單車環台募款300萬元、2024年募集100萬元、2025年參與臺北至花蓮陪騎並號召募集250萬元及捐贈100箱乾拌麵，走訪急難家庭，在他們最脆弱時陪伴度過低谷。'
+            }
+        ];
+
+        let currentPhotoIndex = 0;
+
+        function renderGallery() {
+            const grid = document.getElementById('gallery-grid');
+            grid.innerHTML = galleryData.map((item, idx) => `
+                <div 
+                    onclick="openPhotoModal(${idx})" 
+                    data-category="${item.category}"
+                    class="gallery-item ${item.spanClass} group relative rounded-3xl overflow-hidden cursor-pointer shadow-warm bg-brand-charcoal"
+                >
+                    <img 
+                        src="${item.img}" 
+                        onerror="this.src='https://placehold.co/800x600/3B2C27/FAF7F2?text=TTFB+Foundation'"
+                        alt="${item.title}" 
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/88 via-black/30 to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+                    
+                    <div class="absolute top-4 left-4">
+                        <span class="px-3 py-1 rounded-full bg-white/92 backdrop-blur-sm text-brand-charcoal text-xs font-bold shadow-sm">
+                            ${item.categoryLabel}
+                        </span>
+                    </div>
+
+                    <div class="absolute top-4 right-4 w-9 h-9 rounded-full bg-brand-red text-white flex items-center justify-center opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all">
+                        <i data-lucide="expand" class="w-4 h-4"></i>
+                    </div>
+
+                    <div class="absolute bottom-0 left-0 right-0 p-5 text-white translate-y-1 group-hover:translate-y-0 transition-transform">
+                        <div class="flex items-center gap-2 text-xs text-white/80 mb-1">
+                            <span>${item.date}</span>
+                            <span>•</span>
+                            <span>${item.location}</span>
+                        </div>
+                        <h3 class="font-serif font-bold text-base sm:text-lg leading-snug">${item.title}</h3>
+                    </div>
+                </div>
+            `).join('');
+            lucide.createIcons();
+        }
+        renderGallery();
+
+        function filterGallery(category, btnEl) {
+            document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
+                btn.classList.remove('bg-brand-red', 'text-white', 'shadow-warm');
+                btn.classList.add('bg-white', 'text-brand-charcoal', 'border', 'border-brand-charcoal/10');
+            });
+            btnEl.classList.add('bg-brand-red', 'text-white', 'shadow-warm');
+            btnEl.classList.remove('bg-white', 'text-brand-charcoal', 'border', 'border-brand-charcoal/10');
+
+            document.querySelectorAll('.gallery-item').forEach(item => {
+                const itemCat = item.getAttribute('data-category');
+                if (category === 'all' || itemCat === category) {
+                    item.classList.remove('hidden-item');
+                } else {
+                    item.classList.add('hidden-item');
+                }
+            });
+        }
+
+        function openPhotoModal(index) {
+            currentPhotoIndex = index;
+            updatePhotoModalContent();
+            const modal = document.getElementById('photo-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function updatePhotoModalContent() {
+            const p = galleryData[currentPhotoIndex];
+            document.getElementById('modal-photo-img').src = p.img;
+            document.getElementById('modal-photo-category').textContent = p.categoryLabel;
+            document.getElementById('modal-photo-index').textContent = `${currentPhotoIndex + 1} / ${galleryData.length}`;
+            document.getElementById('modal-photo-title').textContent = p.title;
+            document.getElementById('modal-photo-date').textContent = p.date;
+            document.getElementById('modal-photo-location').textContent = p.location;
+            document.getElementById('modal-photo-story').textContent = p.story;
+        }
+
+        function navigatePhoto(step) {
+            currentPhotoIndex = (currentPhotoIndex + step + galleryData.length) % galleryData.length;
+            updatePhotoModalContent();
+        }
+
+        function closePhotoModal() {
+            const modal = document.getElementById('photo-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeVideoModal();
+                closePhotoModal();
+            }
+            if (!document.getElementById('photo-modal').classList.contains('hidden')) {
+                if (e.key === 'ArrowLeft') navigatePhoto(-1);
+                if (e.key === 'ArrowRight') navigatePhoto(1);
+            }
+        });
+
+        // -------------------- 7. 基金會資訊與 2016–2025 歷年報告書列表（無下拉選單） --------------------
+        const annualReportsList = [
+            {
+                year: '2025',
+                title: '2025 年度公益執行成果（TTFB 2025 永續報告書）',
+                filename: 'TTFB 2025 永續報告書.pdf',
+                url: 'https://worthy-diamond-f123bc4184.media.strapiapp.com/2025_ESG_9e53234d42.pdf',
+                featured: true
+            },
+            { year: '2024', title: '2024 年度公益執行成果報告書', filename: '2024 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2023', title: '2023 年度公益執行成果報告書', filename: '2023 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2022', title: '2022 年度公益執行成果報告書', filename: '2022 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2021', title: '2021 年度公益執行成果報告書', filename: '2021 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2020', title: '2020 年度公益執行成果報告書', filename: '2020 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2019', title: '2019 年度公益執行成果報告書', filename: '2019 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2018', title: '2018 年度公益執行成果報告書', filename: '2018 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2017', title: '2017 年度公益執行成果報告書', filename: '2017 年度公益執行成果報告書.pdf', url: '#' },
+            { year: '2016', title: '2016 年度公益執行成果報告書（成立元年）', filename: '2016 年度公益執行成果報告書.pdf', url: '#' }
+        ];
+
+        function renderAnnualReports() {
+            const grid = document.getElementById('annual-reports-grid');
+            if (!grid) return;
+            grid.innerHTML = annualReportsList.map((item, idx) => `
+                <button 
+                    type="button"
+                    onclick="downloadReportByIndex(${idx})" 
+                    class="group w-full text-left flex items-center justify-between gap-3 p-4 rounded-2xl border transition-all active:scale-[0.99] ${
+                        item.featured 
+                            ? 'sm:col-span-2 bg-brand-light/70 border-brand-red/30 hover:bg-brand-light shadow-warm' 
+                            : 'bg-brand-cream hover:bg-white border-brand-charcoal/10 hover:border-brand-red/30 hover:shadow-sm'
+                    }"
+                >
+                    <div class="flex items-center gap-3 min-w-0">
+                        <span class="px-2.5 py-1 rounded-lg text-xs font-mono font-bold shrink-0 ${
+                            item.featured ? 'bg-brand-red text-white' : 'bg-white text-brand-charcoal border border-brand-charcoal/10'
+                        }">
+                            ${item.year}
+                        </span>
+                        <div class="min-w-0">
+                            <p class="text-sm font-bold text-brand-charcoal truncate group-hover:text-brand-red transition-colors">
+                                ${item.title}
+                            </p>
+                            <p class="text-xs text-brand-muted mt-0.5 truncate">${item.filename}</p>
+                        </div>
+                    </div>
+                    <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold shrink-0 transition-colors ${
+                        item.featured 
+                            ? 'bg-brand-red text-white group-hover:bg-brand-coral' 
+                            : 'bg-white text-brand-charcoal border border-brand-charcoal/15 group-hover:bg-brand-red group-hover:text-white group-hover:border-brand-red'
+                    }">
+                        <i data-lucide="download" class="w-3.5 h-3.5"></i>
+                        <span>PDF</span>
+                    </span>
+                </button>
+            `).join('');
+            lucide.createIcons();
+        }
+        renderAnnualReports();
+
+        function downloadReportByIndex(idx) {
+            const report = annualReportsList[idx];
+            if (!report) return;
+
+            if (report.url && report.url !== '#') {
+                window.open(report.url, '_blank', 'noopener,noreferrer');
+                triggerDownload(report.filename, false);
+            } else {
+                triggerDownload(report.filename, true);
+            }
+        }
+
+        function toggleAccordion(button) {
+            const item = button.closest('.accordion-item');
+            const isActive = item.classList.contains('active');
+            
+            document.querySelectorAll('.accordion-item').forEach(el => el.classList.remove('active'));
+            
+            if (!isActive) {
+                item.classList.add('active');
+            }
+        }
+
+        let toastTimeout;
+        function triggerDownload(filename, isPendingLink = false) {
+            const toast = document.getElementById('toast-notification');
+            document.getElementById('toast-desc').textContent = isPendingLink 
+                ? `已準備下載「${filename}」（請於後台綁定該年度 PDF 檔案連結）`
+                : `正在開啟「${filename}」...`;
+            
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
