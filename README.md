@@ -4,16 +4,16 @@
 
 [瀏覽官網](https://ttfb-foundation.vercel.app/) · [查看改版紀錄](./changelog.md) · [Vercel 部署管理](https://vercel.com/ttfbfoundation-1790/ttfb-foundation) · [Supabase 資料管理](https://supabase.com/dashboard/project/wuopqfyyqvevpztlkskf)
 
-目前正式版 **1.2.0** ｜ 2026-12-15 ｜ [網站程式 a802806](https://github.com/ttfbfoundation/ttfb-foundation/commit/a80280640bec73e30d643e09938ac79e1051cbee)
+目前正式版 **1.2.1** ｜ 2026-12-15 ｜ [網站程式 3bc5045](https://github.com/ttfbfoundation/ttfb-foundation/commit/3bc5045575f538651b140e5d0603144e88e76cc0)
 
 ## 網站導覽
 
 | 區域 | 訪客可以做什麼 |
 | --- | --- |
 | [首頁](https://ttfb-foundation.vercel.app/) | 四張活動照片每 5 秒自動淡入切換，可暫停、續播或手動切換。分頁隱藏時暫停，開啟「減少動態效果」時預設不自動播放。 |
+| [關於我們・執行長的話](https://ttfb-foundation.vercel.app/#about) | 首頁第二區，閱讀成立緣起、合作夥伴介紹與執行長寄語。 |
 | [十年成果](https://ttfb-foundation.vercel.app/#impact) | 重播六項成果數字，點選七項專案長條查看各自的推動年數與說明。 |
 | [公益行動](https://ttfb-foundation.vercel.app/#projects) | 依服務對象篩選六個專案，逐項或一次展開故事。 |
-| [關於我們](https://ttfb-foundation.vercel.app/#about) | 閱讀成立緣起、合作夥伴介紹與執行長寄語。 |
 | [紀實影音](https://ttfb-foundation.vercel.app/#films) | 在同一頁選看四部 YouTube 影片，支援全螢幕播放。 |
 | [活動相簿](https://ttfb-foundation.vercel.app/#moments) | 分類瀏覽、放大照片，使用按鈕或方向鍵翻頁。 |
 | [年度報告](https://ttfb-foundation.vercel.app/#reports) | 展開說明，前往原 Google Sites 查閱 2016 至 2025 年報告。 |
