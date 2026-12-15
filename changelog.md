@@ -10,6 +10,14 @@
 
 目前沒有待發布的變更。下次改版時在此記錄變更內容、影響範圍、資料庫異動與測試結果。正式站驗證通過後，移至下方並補上版本、日期和提交連結。
 
+## 2.0.0 ｜ 2026-12-15 ｜ 完整替換官網 HTML
+
+**已上線** · [網站程式 0faf973](https://github.com/ttfbfoundation/ttfb-foundation/commit/0faf973ea1de9089e7bbba4191819b4a0b98f8f3) · [與前版比較](https://github.com/ttfbfoundation/ttfb-foundation/compare/3bc5045575f538651b140e5d0603144e88e76cc0...0faf973ea1de9089e7bbba4191819b4a0b98f8f3)
+
+- 使用基金會提供的「貼上的文字 (1).txt」完整替換 index.html，沿用原 Vercel 網址。前一版可從 [1.2.1 程式](https://github.com/ttfbfoundation/ttfb-foundation/commit/3bc5045575f538651b140e5d0603144e88e76cc0) 查閱。
+- 改為單幅首頁插畫與 HTML 內建專案內容，未沿用自動輪播與 Supabase 讀取程式。資料庫未變更。
+- 通過 JavaScript 語法檢查，正式站核對桌機與手機七個區塊、四部影片、八張相簿卡片及十個年度入口。附件中相簿欄位顯示 undefined，2016 至 2024 年報告未填網址，手機首頁部分文字與插畫重疊。依原檔保留。
+
 ## 1.2.1 ｜ 2026-12-15 ｜ 執行長的話移至首頁第二區
 
 **已上線** · [網站程式 3bc5045](https://github.com/ttfbfoundation/ttfb-foundation/commit/3bc5045575f538651b140e5d0603144e88e76cc0) · [與前版比較](https://github.com/ttfbfoundation/ttfb-foundation/compare/a80280640bec73e30d643e09938ac79e1051cbee...3bc5045575f538651b140e5d0603144e88e76cc0)
