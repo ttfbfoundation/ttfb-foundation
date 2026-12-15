@@ -10,6 +10,13 @@
 
 目前沒有待發布的變更。下次改版時在此記錄變更內容、影響範圍、資料庫異動與測試結果。正式站驗證通過後，移至下方並補上版本、日期和提交連結。
 
+## 1.2.1 ｜ 2026-12-15 ｜ 執行長的話移至首頁第二區
+
+**已上線** · [網站程式 3bc5045](https://github.com/ttfbfoundation/ttfb-foundation/commit/3bc5045575f538651b140e5d0603144e88e76cc0) · [與前版比較](https://github.com/ttfbfoundation/ttfb-foundation/compare/a80280640bec73e30d643e09938ac79e1051cbee...3bc5045575f538651b140e5d0603144e88e76cc0)
+
+- 「執行長的話」移到首頁照片輪播正下方，保留吳丹鳳執行長照片與〈從一張餐桌開始〉原文。接續顯示十年成果與六大公益行動。
+- 已在正式站核對桌機與手機的區塊順序、照片及標題。輪播程式和 Supabase 資料未變更。
+
 ## 1.2.0 ｜ 2026-12-15 ｜ 首頁照片自動輪播
 
 **已上線** · [網站程式 a802806](https://github.com/ttfbfoundation/ttfb-foundation/commit/a80280640bec73e30d643e09938ac79e1051cbee) · [與前版比較](https://github.com/ttfbfoundation/ttfb-foundation/compare/33ae870d4eb98c5af11a58c329ade1726ebc090f...a80280640bec73e30d643e09938ac79e1051cbee)
