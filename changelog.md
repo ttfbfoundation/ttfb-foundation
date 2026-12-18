@@ -8,11 +8,15 @@
 
 ## 尚未發布
 
-### 2.1.0 ｜ 2026-12-18 ｜ 新版官網 HTML 與 Cloudinary 圖片整合
+目前沒有待發布的網站變更。
+
+## 2.1.0 ｜ 2026-12-18 ｜ 新版官網 HTML 與 Cloudinary 圖片整合
+
+**已上線** · [網站程式 c12ad9c](https://github.com/ttfbfoundation/ttfb-foundation/commit/c12ad9cc83b389c7fb9e5fb88caaabf518cf4f4a) · [Vercel 正式部署](https://vercel.com/ttfbfoundation-1790/ttfb-foundation/7JYCaQDSfkSbBsFsGFxwuFwjW11i)
 
 - 10 張既有官網圖片已成功上傳至 Cloudinary，並將首頁、執行長及相簿的主要圖片網址改為 Cloudinary HTTPS 網址。保留原圖與既有外部備援、YouTube 影片縮圖及年度報告連結。
 - 改用基金會提供的新版完整 HTML（貼上的文字 (1)(2).txt），保留其所有新增功能、版面與文案；相較於該附件僅替換 10 處圖片網址。反向比對與內嵌 JavaScript 語法檢查通過。未變更 Supabase 資料。
-- 目前尚未部署至正式站；須完成預覽與圖片載入測試後再發布。
+- 基金會確認預覽無誤後核准發布；PR #1 已合併至 main，Vercel 正式部署 READY，正式網址 HTTP 200，HTML 含全部 10 個 Cloudinary 網址，main 的 index.html 與核准預覽版本完全一致。未另行逐一測試正式站所有互動功能。
 
 ## 2.0.0 ｜ 2026-12-15 ｜ 完整替換官網 HTML
 
