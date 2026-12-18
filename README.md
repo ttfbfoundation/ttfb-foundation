@@ -6,6 +6,8 @@
 
 目前正式版 **2.1.1** ｜ 2026-12-18 ｜ [網站程式 f473dbf](https://github.com/ttfbfoundation/ttfb-foundation/commit/f473dbfd6ed15b94efb937fc6224be7596645dc6)
 
+待發布預覽 **2.1.2**：僅縮短「執行長的話」標題為「公益不是遠距離的捐助」，內文不變。
+
 ## 網站導覽
 
 - [首頁與基金會使命](https://ttfb-foundation.vercel.app/#top)
