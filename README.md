@@ -4,7 +4,7 @@
 
 [瀏覽官網](https://ttfb-foundation.vercel.app/) · [查看改版紀錄](./changelog.md) · [Vercel 部署管理](https://vercel.com/ttfbfoundation-1790/ttfb-foundation) · [Supabase 資料管理](https://supabase.com/dashboard/project/wuopqfyyqvevpztlkskf)
 
-目前正式版 **2.1.0** ｜ 2026-12-18 ｜ [網站程式 c12ad9c](https://github.com/ttfbfoundation/ttfb-foundation/commit/c12ad9cc83b389c7fb9e5fb88caaabf518cf4f4a)
+目前正式版 **2.1.1** ｜ 2026-12-18 ｜ [網站程式 f473dbf](https://github.com/ttfbfoundation/ttfb-foundation/commit/f473dbfd6ed15b94efb937fc6224be7596645dc6)
 
 ## 網站導覽
 
@@ -18,7 +18,7 @@
 
 ## 如何更新內容
 
-正式版 2.1.0 以基金會於 2026-12-18 提供的新版完整 HTML 覆蓋 [index.html](./index.html)，所有新增功能與內容均保留，僅將 10 張原有圖片的網址替換為 Cloudinary HTTPS 網址。網站沿用單頁 HTML 管理：首頁採單張插畫，沒有沿用 1.2.1 版的照片自動輪播。公益專案、成果數據、影片、活動照片和年度報告皆寫在同一檔案中。既有 Supabase 資料表保留，本版不讀取該表，修改資料庫不會更新正式站。
+2.1.0 以基金會於 2026-12-18 提供的新版完整 HTML 覆蓋 [index.html](./index.html)，所有新增功能與內容均保留，僅將 10 張原有圖片的網址替換為 Cloudinary HTTPS 網址。網站沿用單頁 HTML 管理：首頁採單張插畫，沒有沿用 1.2.1 版的照片自動輪播。公益專案、成果數據、影片、活動照片和年度報告皆寫在同一檔案中。既有 Supabase 資料表保留，本版不讀取該表，修改資料庫不會更新正式站。
 
 在專案根目錄執行 `python3 -m http.server 8000 --bind 127.0.0.1`，開啟 [本機預覽](http://127.0.0.1:8000/)。不需編譯。預覽時請連網，以便載入 Tailwind CSS、Chart.js、Lucide、Google Fonts、外部圖片與 YouTube 影片。
 
@@ -26,9 +26,9 @@
 
 官網首頁主視覺、執行長照片與八張相簿圖片已搬遷至 Cloudinary（Cloud Name：`ve7c7xs1`，資料夾：`ttfb-foundation/website`）。在 Cloudinary 媒體庫管理原圖，更新圖片時將新的 HTTPS 交付網址寫入 index.html。YouTube 的影片縮圖和播放來源保留，外部備援圖亦保留。公開圖片網址不需 API Secret。正式站已成功部署並核對全部 10 個 Cloudinary 圖片網址。
 
-## 年度成果報告（2.1.1 待發布）
+## 年度成果報告（2.1.1）
 
-2016 至 2025 年的 10 份報告均已遷移至 Cloudinary 的 `ttfb-foundation/annual-reports` 資料夾。9 份為原始 PDF；2023 年公開副本由 11,824,974 bytes 最佳化為 7,405,587 bytes，僅封面照片重新取樣及高品質壓縮，10 頁文字、連結與頁面尺寸一致，內頁九頁渲染像素完全一致。10 份公開 PDF 均通過 HTTP 200 及完整下載核對，2023 副本下載的 SHA-256 與上傳檔一致。所有 Google Drive 原始檔維持不變，作為備份。正式版仍為 2.1.0。
+2016 至 2025 年的 10 份報告均已遷移至 Cloudinary 的 `ttfb-foundation/annual-reports` 資料夾。9 份為原始 PDF；2023 年公開副本由 11,824,974 bytes 最佳化為 7,405,587 bytes，僅封面照片重新取樣及高品質壓縮，10 頁文字、連結與頁面尺寸一致，內頁九頁渲染像素完全一致。10 份公開 PDF 均通過 HTTP 200 及完整下載核對，2023 副本下載的 SHA-256 與上傳檔一致。所有 Google Drive 原始檔維持不變，作為備份。基金會確認預覽後已正式發布 2.1.1；Vercel READY，正式網址 HTTP 200，HTML 與核准預覽完全一致，並核對全部 10 個報告網址。
 
 ## 歷史版本 2.0.0 已知事項（供追蹤）
 

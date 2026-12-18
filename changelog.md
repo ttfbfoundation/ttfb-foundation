@@ -8,11 +8,15 @@
 
 ## 尚未發布
 
-### 2.1.1 ｜ 2026-12-18 ｜ 年度成果 PDF 遷移
+目前沒有待發布的網站變更。
+
+## 2.1.1 ｜ 2026-12-18 ｜ 年度成果 PDF 遷移
+
+**已上線** · [網站程式 f473dbf](https://github.com/ttfbfoundation/ttfb-foundation/commit/f473dbfd6ed15b94efb937fc6224be7596645dc6) · [Vercel 正式部署](https://vercel.com/ttfbfoundation-1790/ttfb-foundation/HMHuzuGR9pjMZPp4MwXNnYFe4AmS)
 
 - 2016～2025 年共 10 份年度報告均已上傳至 Cloudinary，公開下載 HTTP 200。除 2023 年以外的 9 份維持原始 PDF。
 - 2023 年 PDF 原檔 11,824,974 bytes，公開副本最佳化為 7,405,587 bytes；封面照片由 6000 × 3375 縮至 2400 × 1350 像素，品質 89 JPEG。其餘九頁渲染像素一致，所有頁面文字、連結和尺寸相同，下載 SHA-256 與上傳副本一致。原始 Google Drive 報告保留。
-- 官網只替換 10 個年度報告網址，原版面、功能及資料不變；反向比對完全一致。正式站仍為 2.1.0，需確認預覽後才發布。
+- 官網只替換 10 個年度報告網址，原版面、功能及資料不變；反向比對完全一致。基金會確認預覽無誤後核准發布；PR #2 已合併至 main，Vercel 正式部署 READY，正式網址 HTTP 200，HTML 與核准預覽完全一致，並核對全部 10 個 Cloudinary PDF 及 10 張圖片網址。未另行逐一測試正式站所有互動功能。
 
 ## 2.1.0 ｜ 2026-12-18 ｜ 新版官網 HTML 與 Cloudinary 圖片整合
 
