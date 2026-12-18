@@ -26,6 +26,10 @@
 
 官網首頁主視覺、執行長照片與八張相簿圖片已搬遷至 Cloudinary（Cloud Name：`ve7c7xs1`，資料夾：`ttfb-foundation/website`）。在 Cloudinary 媒體庫管理原圖，更新圖片時將新的 HTTPS 交付網址寫入 index.html。YouTube 的影片縮圖和播放來源保留，外部備援圖亦保留。公開圖片網址不需 API Secret。正式站已成功部署並核對全部 10 個 Cloudinary 圖片網址。
 
+## 年度成果報告（2.1.1 待發布）
+
+2016 至 2025 年的 10 份報告均已遷移至 Cloudinary 的 `ttfb-foundation/annual-reports` 資料夾。9 份為原始 PDF；2023 年公開副本由 11,824,974 bytes 最佳化為 7,405,587 bytes，僅封面照片重新取樣及高品質壓縮，10 頁文字、連結與頁面尺寸一致，內頁九頁渲染像素完全一致。10 份公開 PDF 均通過 HTTP 200 及完整下載核對，2023 副本下載的 SHA-256 與上傳檔一致。所有 Google Drive 原始檔維持不變，作為備份。正式版仍為 2.1.0。
+
 ## 歷史版本 2.0.0 已知事項（供追蹤）
 
 - 活動相簿的八張卡片有未填欄位，頁面會顯示 undefined。
