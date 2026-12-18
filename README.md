@@ -22,6 +22,10 @@
 
 在專案根目錄執行 `python3 -m http.server 8000 --bind 127.0.0.1`，開啟 [本機預覽](http://127.0.0.1:8000/)。不需編譯。預覽時請連網，以便載入 Tailwind CSS、Chart.js、Lucide、Google Fonts、外部圖片與 YouTube 影片。
 
+## 圖片管理（2.0.1 待發布）
+
+官網首頁主視覺、執行長照片與八張相簿圖片已搬遷至 Cloudinary（Cloud Name：`ve7c7xs1`，資料夾：`ttfb-foundation/website`）。在 Cloudinary 媒體庫管理原圖，更新圖片時將新的 HTTPS 交付網址寫入 index.html。YouTube 的影片縮圖和播放來源保留，外部備援圖亦保留。公開圖片網址不需 API Secret。正式版仍為 2.0.0，待預覽和上線驗證後再更新版本。
+
 ## 附件版本已知事項
 
 - 活動相簿的八張卡片有未填欄位，頁面會顯示 undefined。
