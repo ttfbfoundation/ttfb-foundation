@@ -4,9 +4,7 @@
 
 [瀏覽官網](https://ttfb-foundation.vercel.app/) · [查看改版紀錄](./changelog.md) · [Vercel 部署管理](https://vercel.com/ttfbfoundation-1790/ttfb-foundation) · [Supabase 資料管理](https://supabase.com/dashboard/project/wuopqfyyqvevpztlkskf)
 
-目前正式版 **2.1.1** ｜ 2026-12-18 ｜ [網站程式 f473dbf](https://github.com/ttfbfoundation/ttfb-foundation/commit/f473dbfd6ed15b94efb937fc6224be7596645dc6)
-
-待確認預覽版 **2.2.0** ｜ 2026-12-18 ｜ 限期公益活動公告條（正式版仍為 2.1.1）
+目前正式版 **2.2.0** ｜ 2026-12-18 ｜ [網站程式 7f33b9d](https://github.com/ttfbfoundation/ttfb-foundation/commit/7f33b9d975ac1329140280b2e540f9520df5a148)
 
 ## 網站導覽
 
@@ -32,9 +30,9 @@
 
 2016 至 2025 年的 10 份報告均已遷移至 Cloudinary 的 `ttfb-foundation/annual-reports` 資料夾。9 份為原始 PDF；2023 年公開副本由 11,824,974 bytes 最佳化為 7,405,587 bytes，僅封面照片重新取樣及高品質壓縮，10 頁文字、連結與頁面尺寸一致，內頁九頁渲染像素完全一致。10 份公開 PDF 均通過 HTTP 200 及完整下載核對，2023 副本下載的 SHA-256 與上傳檔一致。所有 Google Drive 原始檔維持不變，作為備份。基金會確認預覽後已正式發布 2.1.1；Vercel READY，正式網址 HTTP 200，HTML 與核准預覽完全一致，並核對全部 10 個報告網址。
 
-## 限期公益活動公告（2.2.0，待確認發布）
+## 限期公益活動公告（2.2.0）
 
-固定導覽列上方新增窄版品牌紅色公告條，連結至台灣世界展望會募款專頁，另開分頁。`index.html` 中的 `campaign-announcement` 可維護公告標題、外部網址及 `data-expires-at` 截止時間。本次顯示至台灣時間 2027-01-31 23:59:59，2027-02-01 00:00:00（UTC+08:00）起由瀏覽器自動隱藏並恢復原版頭高度；不需重新部署。手機版可分兩行；已開啟的前景頁面也會定時檢查，回到分頁時立即重查。以訪客裝置時間為依據。
+固定導覽列上方新增窄版品牌紅色公告條，連結至台灣世界展望會募款專頁，另開分頁。`index.html` 中的 `campaign-announcement` 可維護公告標題、外部網址及 `data-expires-at` 截止時間。本次顯示至台灣時間 2027-01-31 23:59:59，2027-02-01 00:00:00（UTC+08:00）起由瀏覽器自動隱藏並恢復原版頭高度；不需重新部署。手機版可分兩行；已開啟的前景頁面也會定時檢查，回到分頁時立即重查。以訪客裝置時間為依據。基金會已確認預覽，PR #4 合併至 main；Vercel 正式部署 READY，正式網址 HTTP 200，HTML 與核准預覽完全一致，並核對全部 20 個 Cloudinary 資源網址。
 
 ## 歷史版本 2.0.0 已知事項（供追蹤）
 
