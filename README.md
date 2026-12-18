@@ -6,6 +6,8 @@
 
 目前正式版 **2.2.0** ｜ 2026-12-18 ｜ [網站程式 7f33b9d](https://github.com/ttfbfoundation/ttfb-foundation/commit/7f33b9d975ac1329140280b2e540f9520df5a148)
 
+待發布預覽 **2.2.1**：安全標頭、圖片右鍵及拖曳保護；保留 2.2.0 公益公告和原執行長標題。CSP 基礎限制強制生效，完整資源來源政策先以 Report-Only 觀察。現有第三方 CDN 程式未替換，避免改版影響。詳見改版紀錄。
+
 ## 網站導覽
 
 - [首頁與基金會使命](https://ttfb-foundation.vercel.app/#top)
