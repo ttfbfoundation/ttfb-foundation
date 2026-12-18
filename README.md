@@ -4,9 +4,9 @@
 
 [瀏覽官網](https://ttfb-foundation.vercel.app/) · [查看改版紀錄](./changelog.md) · [Vercel 部署管理](https://vercel.com/ttfbfoundation-1790/ttfb-foundation) · [Supabase 資料管理](https://supabase.com/dashboard/project/wuopqfyyqvevpztlkskf)
 
-目前正式版 **2.2.0** ｜ 2026-12-18 ｜ [網站程式 7f33b9d](https://github.com/ttfbfoundation/ttfb-foundation/commit/7f33b9d975ac1329140280b2e540f9520df5a148)
+目前正式版 **2.2.1** ｜ 2026-12-18 ｜ [網站程式 5841331](https://github.com/ttfbfoundation/ttfb-foundation/commit/5841331b93c862cfa1fd67d8446bb32e5362f888)
 
-待發布預覽 **2.2.1**：安全標頭、圖片右鍵及拖曳保護；保留 2.2.0 公益公告和原執行長標題。CSP 基礎限制強制生效，完整資源來源政策先以 Report-Only 觀察。現有第三方 CDN 程式未替換，避免改版影響。詳見改版紀錄。
+**2.2.1 資安強化（已上線）**：安全標頭、圖片右鍵及拖曳保護；保留 2.2.0 公益公告和原執行長標題。CSP 基礎限制強制生效，完整資源來源政策先以 Report-Only 觀察。現有第三方 CDN 程式未替換，避免改版影響。詳見改版紀錄。
 
 ## 網站導覽
 
