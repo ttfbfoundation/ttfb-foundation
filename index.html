@@ -61,6 +61,43 @@
             cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='%23B83B3A' stroke='%23FFFFFF' stroke-width='1.5'><path d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/></svg>") 10 10, auto;
         }
 
+        /* 限期公益活動公告條：與固定版頭整合，截止後恢復原版面。 */
+        #campaign-announcement[hidden] { display: none !important; }
+        #campaign-announcement {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            column-gap: 10px;
+            row-gap: 2px;
+            min-height: 40px;
+            box-sizing: border-box;
+            padding: 8px 14px;
+            background: #B83B3A;
+            color: #FFFFFF;
+            font-size: 13px;
+            font-weight: 500;
+            line-height: 1.4;
+            text-align: center;
+            text-decoration: none;
+        }
+        #campaign-announcement:hover { background: #9C302F; }
+        #campaign-announcement:focus-visible { outline: 2px solid #FFFFFF; outline-offset: -4px; }
+        #campaign-announcement .campaign-separator { opacity: .75; }
+        #campaign-announcement .campaign-title { font-weight: 700; }
+        #top { padding-top: calc(5rem + var(--campaign-announcement-height, 0px)); }
+        html { scroll-padding-top: var(--campaign-announcement-height, 0px); }
+        @media (max-width: 639px) {
+            #campaign-announcement {
+                flex-direction: column;
+                gap: 2px;
+                min-height: 44px;
+                padding: 5px 10px;
+                font-size: 12px;
+            }
+            #campaign-announcement .campaign-separator { display: none; }
+        }
+
         /* 1. 呼吸感暖光外框（套用在首屏主按鈕、執行長肖像、2025報告書） */
         @keyframes softGlowPulse {
             0%, 100% {
@@ -286,6 +323,44 @@
 
     <!-- ==================== 1. 頂部固定導覽列 (Sticky Navbar) ==================== -->
     <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-brand-cream/90 backdrop-blur-md border-b border-brand-charcoal/[0.06]">
+        <!-- 限期公益活動（台灣時間 2027/02/01 00:00 起自動隱藏） -->
+        <a id="campaign-announcement"
+           href="https://www.worldvision.org.tw/donations/27419"
+           target="_blank" rel="noopener noreferrer" hidden
+           data-expires-at="2027-02-01T00:00:00+08:00"
+           aria-label="愛心募集至2027年1月31日：部落的新鮮蔬菜，支持媽媽自立（另開台灣世界展望會網站）">
+            <span>愛心募集至 <time datetime="2027-01-31">2027.01.31</time></span>
+            <span class="campaign-separator" aria-hidden="true">｜</span>
+            <span class="campaign-title">部落的新鮮蔬菜，支持媽媽自立 <span aria-hidden="true">↗</span></span>
+        </a>
+        <script>
+            // 日期採明確 UTC+08:00 台灣時區，無須重新部署或另外設定排程。
+            (() => {
+                const announcement = document.getElementById('campaign-announcement');
+                const expiresAt = Date.parse(announcement.dataset.expiresAt);
+                const root = document.documentElement;
+                let timer;
+                const measure = () => {
+                    const height = announcement.hidden ? 0 : Math.ceil(announcement.getBoundingClientRect().height);
+                    root.style.setProperty('--campaign-announcement-height', height + 'px');
+                };
+                const update = () => {
+                    clearTimeout(timer);
+                    const remaining = expiresAt - Date.now();
+                    announcement.hidden = !(remaining > 0);
+                    measure();
+                    if (remaining > 0) timer = setTimeout(update, Math.min(remaining, 60000));
+                };
+                update();
+                if (typeof ResizeObserver !== 'undefined') new ResizeObserver(measure).observe(announcement);
+                window.addEventListener('resize', measure);
+                window.addEventListener('pageshow', update);
+                document.addEventListener('visibilitychange', () => {
+                    if (!document.hidden) update();
+                });
+                if (document.fonts) document.fonts.ready.then(measure);
+            })();
+        </script>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                 <!-- 品牌 Logo -->
