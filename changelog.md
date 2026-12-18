@@ -8,7 +8,12 @@
 
 ## 尚未發布
 
-目前沒有待發布的網站變更。
+### 2.2.1 ｜ 2026-12-18 ｜ 官網資安強化（預覽）
+
+- 以正式版 2.2.0 為基礎，保留限期公益活動公告、原執行長標題、所有文字、版面、功能及 20 個 Cloudinary 網址。加入委派式圖片 contextmenu 與 dragstart 防護，不限制文字、一般連結或 PDF 下載；無法防止截圖或直接網址取圖。
+- 新增 vercel.json：X-Frame-Options DENY、nosniff、Referrer-Policy、Permissions-Policy；基礎 CSP 強制限制 frame-ancestors、object-src、base-uri、form-action；資源來源完整政策先用 Report-Only 模式（無遠端回報收集端點，供瀏覽器主控台檢查）。既有 HTTPS/HSTS 保留。
+- 著作權聲明已存在，維持原文。外部資源檢查發現 Tailwind Play CDN 為開發用途，Chart.js 及 Lucide 版本未固定且未設 SRI，建議後續獨立改版改用編譯 CSS、固定並驗證第三方版本。本版只檢查、不替換依賴；無法據此宣稱無已知漏洞。
+- Vercel 目前無自訂防火牆設定，預設平台防護生效；未調整防火牆、帳號、Cloudinary 或 Supabase，未升級方案。待預覽驗證與基金會確認後正式發布。
 
 ## 2.2.0 ｜ 2026-12-18 ｜ 限期公益活動公告條
 

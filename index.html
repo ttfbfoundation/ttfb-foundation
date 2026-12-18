@@ -2317,5 +2317,15 @@
             }
         });
     </script>
+    <script>
+        // 2.2.1: 僅限制圖片的右鍵選單與拖曳；保留文字、連結、PDF 與觸控操作。
+        (function () {
+            function protectImage(event) {
+                if (event.target instanceof HTMLImageElement) event.preventDefault();
+            }
+            document.addEventListener('contextmenu', protectImage, { capture: true });
+            document.addEventListener('dragstart', protectImage, { capture: true });
+        })();
+    </script>
 </body>
 </html>
